@@ -9,8 +9,8 @@ https://nevenblue.github.io/memin-pinguin/
 ## Key Features
 
 - **Classic Comic Design**: Golden yellow sunburst hero with halftone accents, transparent official Memín Pinguín artwork (`assets/memin-hero.png`), comic action sparks, and 3 signature cards (Yellow, Red, Blue) with speech bubbles.
-- **Live Launch Countdown**: Real-time `DAYS : HOURS : MINS : SECS` countdown timer.
-- **Whitelist Notification Form**: Email validation, `localStorage` persistence, and comic burst animations.
+- **Live Launch Countdown**: Real-time `DAYS : HOURS : MINS : SECS` countdown targeting `2026-12-24 21:00 WIB (UTC+7)`.
+- **Launch Alert Form**: Email validation, `localStorage` persistence, and comic burst animations (no whitelist — 100% fair launch).
 - **Meme Coin Launch Sections**: Copyable Contract Address (`CA`), Tokenomics (`1B $MEMIN`, `0% Tax`, `LP Locked`), 4-step **How to Buy** guide, **3-Episode Roadmap**, and **Community** links.
 
 ## Quick Customization
