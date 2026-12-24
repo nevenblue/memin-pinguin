@@ -1201,18 +1201,17 @@
         <a href="#tokenomics">Tokenomics</a>
         <a href="#how-to-buy">How to Buy</a>
         <a href="#roadmap">Roadmap</a>
-        <a href="#community">Community</a>
       </nav>
 
       <div class="nav-right">
         <div class="nav-socials" aria-label="Official social media">
-          <a href="#community" title="Instagram" aria-label="Instagram">
+          <a href="#notify" title="Instagram" aria-label="Instagram">
             <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
           </a>
-          <a href="#community" title="X / Twitter" aria-label="X / Twitter">
+          <a href="#notify" title="X / Twitter" aria-label="X / Twitter">
             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           </a>
-          <a href="#community" title="Telegram" aria-label="Telegram">
+          <a href="#notify" title="Telegram" aria-label="Telegram">
             <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
           </a>
         </div>
@@ -1528,26 +1527,6 @@
         </div>
       </div>
     </section>
-
-    <!-- ================= COMMUNITY SECTION ================= -->
-    <section class="section-band white" id="community">
-      <div class="section-container">
-        <div class="community-banner">
-          <div class="community-copy">
-            <h2>Rally With the Amigos!</h2>
-            <p>
-              Don't miss the official Contract Address drop or minute-by-minute $MEMIN launch updates. Follow our official channels today!
-            </p>
-          </div>
-          <div class="community-actions">
-            <a href="https://pump.fun" target="_blank" rel="noopener noreferrer" class="comm-btn">💊 Pump.fun</a>
-            <a href="#notify" class="comm-btn">✈️ Telegram</a>
-            <a href="#notify" class="comm-btn">𝕏 Twitter / X</a>
-            <button type="button" class="comm-btn" id="shareBtn">🔗 Share Page</button>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- ================= FOOTER ================= -->
@@ -1560,7 +1539,6 @@
         <a href="#tokenomics">Tokenomics</a>
         <a href="#how-to-buy">How to Buy</a>
         <a href="#roadmap">Roadmap</a>
-        <a href="#community">Community</a>
       </div>
       <p style="font-size: 0.88rem; color: #ddd;">© <span id="year">2026</span> Memín Pinguín Community. All rights reserved.</p>
       <p class="disclaimer">
@@ -1798,40 +1776,8 @@
       }
 
       // ============================================================
-      // 7. SHARE BUTTON & DYNAMIC YEAR
+      // 7. DYNAMIC YEAR
       // ============================================================
-      const shareBtn = document.getElementById('shareBtn');
-      shareBtn.addEventListener('click', async () => {
-        const shareData = {
-          title: 'Memín Pinguín ($MEMIN) — Official Meme Coin Launch',
-          text: 'Join the wild Memín Pinguín ($MEMIN) meme coin adventure!',
-          url: window.location.href
-        };
-
-        if (navigator.share) {
-          try {
-            await navigator.share(shareData);
-            return;
-          } catch {
-            // Fall through to clipboard copy if dismissed
-          }
-        }
-
-        try {
-          await navigator.clipboard.writeText(window.location.href);
-          const original = shareBtn.textContent;
-          shareBtn.textContent = '✅ Link Copied!';
-          setTimeout(() => {
-            shareBtn.textContent = original;
-          }, 2000);
-        } catch {
-          shareBtn.textContent = '📋 Copy browser URL';
-          setTimeout(() => {
-            shareBtn.textContent = '🔗 Share Page';
-          }, 2200);
-        }
-      });
-
       document.getElementById('year').textContent = new Date().getFullYear();
     })();
   </script>
