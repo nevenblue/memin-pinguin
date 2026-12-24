@@ -431,6 +431,38 @@
       margin-right: 4px;
     }
 
+    .ca-text span {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: -0.2px;
+    }
+
+    .ca-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .ca-buy-btn {
+      background: var(--green);
+      color: #ffffff;
+      border: 2px solid var(--ink);
+      border-radius: 7px;
+      padding: 4px 10px;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+
+    .ca-buy-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
     .ca-copy-btn {
       background: var(--yellow);
       color: var(--ink);
@@ -1204,7 +1236,7 @@
       </nav>
 
       <div class="nav-right">
-        <a href="#notify" class="nav-cta" id="navCtaBtn">Launch Alert</a>
+        <a href="https://pump.fun/coin/GefWhJQMFJKAepvnBRVoNZ1QPdsaddzamAMN59Tjpump" target="_blank" rel="noopener noreferrer" class="nav-cta" id="navCtaBtn">💊 Buy on Pump.fun</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
       </div>
     </div>
@@ -1263,11 +1295,14 @@
           <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
 
           <div class="ca-strip">
-            <div class="ca-text">
-              <strong>$MEMIN CA:</strong>
-              <span id="caValue">Live on Pump.fun at 14:00 UTC</span>
+            <div class="ca-text" title="GefWhJQMFJKAepvnBRVoNZ1QPdsaddzamAMN59Tjpump">
+              <strong>CA:</strong>
+              <span id="caValue">GefWhJQMFJKAepvnBRVoNZ1QPdsaddzamAMN59Tjpump</span>
             </div>
-            <button type="button" class="ca-copy-btn" id="copyCaBtn">Copy CA</button>
+            <div class="ca-actions">
+              <button type="button" class="ca-copy-btn" id="copyCaBtn">Copy CA</button>
+              <a href="https://pump.fun/coin/GefWhJQMFJKAepvnBRVoNZ1QPdsaddzamAMN59Tjpump" target="_blank" rel="noopener noreferrer" class="ca-buy-btn">💊 Pump.fun</a>
+            </div>
           </div>
 
           <div class="hero-pills">
@@ -1460,7 +1495,7 @@
           <div class="step-card">
             <div class="step-num">03</div>
             <h3>Open Pump.fun</h3>
-            <p>At 14:00 UTC, open the official $MEMIN Pump.fun link published here &amp; in our socials, then connect your wallet.</p>
+            <p>Open the official <a href="https://pump.fun/coin/GefWhJQMFJKAepvnBRVoNZ1QPdsaddzamAMN59Tjpump" target="_blank" rel="noopener noreferrer" style="color: var(--red); font-weight: 700;">$MEMIN Pump.fun page</a> and connect your Solana wallet.</p>
           </div>
           <div class="step-card">
             <div class="step-num">04</div>
@@ -1543,8 +1578,8 @@
       // ============================================================
       // Set your official launch date (Today at 14:00 UTC)
       const CONFIGURED_LAUNCH = new Date('2026-12-24T14:00:00Z').getTime();
-      // Replace with your live Solana / Pump.fun Contract Address once deployed
-      const OFFICIAL_CA = 'Live on Pump.fun at 14:00 UTC';
+      // Official Solana / Pump.fun Contract Address
+      const OFFICIAL_CA = 'GefWhJQMFJKAepvnBRVoNZ1QPdsaddzamAMN59Tjpump';
 
       const caValueEl = document.getElementById('caValue');
       caValueEl.textContent = OFFICIAL_CA;
@@ -1697,10 +1732,6 @@
 
         const rect = notifyForm.getBoundingClientRect();
         spawnComicBurst(rect.left + rect.width * 0.78, rect.top, 7);
-      });
-
-      document.getElementById('navCtaBtn').addEventListener('click', () => {
-        setTimeout(() => emailInput.focus(), 320);
       });
 
       // ============================================================
