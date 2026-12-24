@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memín Pinguín — Official Website Coming Soon</title>
+  <meta name="description" content="The official Memín Pinguín website is launching soon! Join the VIP list for exclusive previews, classic comic nostalgia, and community updates." />
+  <meta property="og:title" content="Memín Pinguín — Official Website Coming Soon" />
+  <meta property="og:description" content="Classic comic energy meets a brand-new digital home. Sign up to be notified the moment we launch!" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --yellow: #FFC300;
+      --yellow-light: #FFD84D;
+      --red: #D9261C;
+      --orange: #F26419;
+      --blue: #2B7BB9;
+      --cream: #FFF8E7;
+      --ink: #111111;
+      --green: #22A06B;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Fredoka', sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      overflow-x: hidden;
+      background-image: radial-gradient(rgba(17, 17, 17, 0.05) 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+    }
+
+    /* Accessible Focus */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    .char-circle:focus-visible {
+      outline: 3px dashed var(--blue);
+      outline-offset: 4px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #ffffff;
+      border-bottom: 4px solid var(--ink);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      line-height: 0.9;
+      color: var(--red);
+      text-shadow:
+        -2px -2px 0 var(--ink),
+         2px -2px 0 var(--ink),
+        -2px  2px 0 var(--ink),
+         2px  2px 0 var(--ink),
+         3px  3px 0 var(--ink);
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.15s ease;
+    }
+
+    .logo:hover {
+      transform: rotate(-2deg) scale(1.03);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--orange);
+      text-decoration: underline;
+      text-underline-offset: 6px;
+      text-decoration-thickness: 3px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-cta {
+      background: var(--orange);
+      color: #fff;
+      font-weight: 700;
+      padding: 10px 18px;
+      border: 3px solid var(--ink);
+      border-radius: 10px;
+      box-shadow: 3px 3px 0 var(--ink);
+      text-decoration: none;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+      display: inline-block;
+    }
+
+    .nav-cta:hover {
+      background: var(--red);
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    .nav-cta:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 3px 3px 0 var(--ink);
+      width: 44px;
+      height: 44px;
+      font-size: 1.35rem;
+      font-weight: 700;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Ticker Banner */
+    .comic-ticker {
+      background: var(--ink);
+      color: var(--yellow);
+      border-bottom: 4px solid var(--ink);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 8px 0;
+      font-family: 'Bangers', cursive;
+      font-size: 1.15rem;
+      letter-spacing: 1.5px;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      gap: 36px;
+      animation: marquee 24s linear infinite;
+    }
+
+    .comic-ticker:hover .ticker-track {
+      animation-play-state: paused;
+    }
+
+    .ticker-dot {
+      color: var(--red);
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background:
+        repeating-conic-gradient(
+          from 0deg at 74% 52%,
+          var(--yellow) 0deg 12deg,
+          var(--yellow-light) 12deg 24deg
+        );
+      border-bottom: 4px solid var(--ink);
+      padding: 56px 24px 68px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(217, 38, 28, 0.16) 2px, transparent 2px);
+      background-size: 18px 18px;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fff;
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 6px 14px;
+      font-weight: 700;
+      font-size: 1rem;
+      transform: rotate(-1.5deg);
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.8rem, 5.2vw, 4.5rem);
+      line-height: 1.02;
+      letter-spacing: 1.2px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 span {
+      color: var(--red);
+      text-shadow:
+        -2px -2px 0 var(--ink),
+         2px -2px 0 var(--ink),
+        -2px  2px 0 var(--ink),
+         2px  2px 0 var(--ink),
+         3px  3px 0 var(--ink);
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      line-height: 1.55;
+      max-width: 520px;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .countdown-label {
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.6px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .countdown {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .time-box {
+      background: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 10px;
+      box-shadow: 4px 4px 0 var(--ink);
+      min-width: 72px;
+      padding: 10px 8px;
+      text-align: center;
+      transition: transform 0.15s ease;
+    }
+
+    .time-box.tick {
+      transform: translateY(-2px);
+    }
+
+    .time-box .num {
+      font-family: 'Bangers', cursive;
+      font-size: 2.1rem;
+      line-height: 1;
+      display: block;
+      letter-spacing: 1px;
+    }
+
+    .time-box .lbl {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    .colon {
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+    }
+
+    .notify-form {
+      display: flex;
+      max-width: 490px;
+      background: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 6px;
+      gap: 6px;
+    }
+
+    .notify-form input {
+      flex: 1;
+      border: none;
+      outline: none;
+      padding: 10px 12px;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1rem;
+      background: transparent;
+      min-width: 0;
+    }
+
+    .notify-form button {
+      background: var(--orange);
+      color: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.1s ease, background-color 0.15s ease;
+    }
+
+    .notify-form button:hover {
+      background: var(--red);
+    }
+
+    .notify-form button:active {
+      transform: scale(0.97);
+    }
+
+    .form-msg {
+      margin-top: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      min-height: 24px;
+      color: var(--ink);
+    }
+
+    .form-msg.success {
+      color: #0b5d3b;
+    }
+
+    .form-msg.error {
+      color: var(--red);
+    }
+
+    .waitlist-meta {
+      margin-top: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      opacity: 0.85;
+    }
+
+    /* Character Showcase */
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-logo-stack {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.6rem, 4.5vw, 3.8rem);
+      line-height: 0.88;
+      text-align: center;
+      color: var(--red);
+      text-shadow:
+        -3px -3px 0 #fff,
+         3px -3px 0 #fff,
+        -3px  3px 0 #fff,
+         3px  3px 0 #fff,
+         0   -3px 0 #fff,
+         0    3px 0 #fff,
+        -3px  0   0 #fff,
+         3px  0   0 #fff,
+         5px  5px 0 var(--ink);
+      margin-bottom: -18px;
+      z-index: 2;
+      transform: rotate(-2deg);
+      user-select: none;
+    }
+
+    .char-circle {
+      width: min(360px, 85vw);
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      background: var(--yellow);
+      border: 6px solid var(--ink);
+      box-shadow: 8px 8px 0 var(--ink);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      user-select: none;
+    }
+
+    .char-circle:hover {
+      transform: scale(1.03) rotate(1deg);
+      box-shadow: 10px 10px 0 var(--ink);
+    }
+
+    .char-circle.pop {
+      animation: comicPop 0.35s ease;
+    }
+
+    @keyframes comicPop {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.08) rotate(-3deg); }
+      70% { transform: scale(0.97) rotate(2deg); }
+      100% { transform: scale(1); }
+    }
+
+    .char-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .char-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at 50% 45%, #FFF8E7 0%, var(--yellow-light) 55%, var(--orange) 100%);
+      padding: 20px;
+      position: relative;
+    }
+
+    .char-fallback svg {
+      width: 82%;
+      height: 82%;
+      filter: drop-shadow(4px 4px 0 var(--ink));
+    }
+
+    .char-hint {
+      margin-top: 14px;
+      background: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .bubble {
+      position: absolute;
+      top: 14px;
+      right: 4px;
+      background: #fff;
+      border: 3px solid var(--ink);
+      border-radius: 20px;
+      padding: 9px 15px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 3px 3px 0 var(--ink);
+      z-index: 3;
+      animation: float 3s ease-in-out infinite;
+      max-width: 190px;
+      text-align: center;
+    }
+
+    .bubble::after {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 24px;
+      width: 14px;
+      height: 14px;
+      background: #fff;
+      border-right: 3px solid var(--ink);
+      border-bottom: 3px solid var(--ink);
+      transform: rotate(45deg);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    /* Section Header Helper */
+    .section-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      background: var(--yellow);
+      border: 3px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      padding: 4px 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 12px;
+      transform: rotate(-1deg);
+    }
+
+    .section-head h2 {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+
+    .section-head p {
+      max-width: 600px;
+      margin: 10px auto 0;
+      font-size: 1.02rem;
+      line-height: 1.5;
+      color: #2c2c2c;
+    }
+
+    /* Feature Cards */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .card {
+      border: 4px solid var(--ink);
+      border-radius: 16px;
+      padding: 32px 24px 26px;
+      box-shadow: 6px 6px 0 var(--ink);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 9px 9px 0 var(--ink);
+    }
+
+    .card.yellow {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .card.red {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .card.blue {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .card-bubble {
+      position: absolute;
+      top: -16px;
+      right: 16px;
+      background: #fff;
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      box-shadow: 2px 2px 0 var(--ink);
+      text-transform: uppercase;
+    }
+
+    .card-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: #fff;
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.65rem;
+    }
+
+    .card h3 {
+      font-family: 'Bangers', cursive;
+      font-size: 1.95rem;
+      letter-spacing: 1px;
+      line-height: 1.05;
+      margin-top: 4px;
+    }
+
+    .card.red h3,
+    .card.blue h3 {
+      text-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .card p {
+      font-size: 0.98rem;
+      line-height: 1.55;
+      font-weight: 500;
+      opacity: 0.96;
+    }
+
+    /* Comic Strip Roadmap Section */
+    .roadmap-section {
+      background: #ffffff;
+      border-top: 4px solid var(--ink);
+      border-bottom: 4px solid var(--ink);
+    }
+
+    .comic-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .panel {
+      background: var(--cream);
+      border: 4px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink);
+      padding: 24px 20px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .panel-tag {
+      align-self: flex-start;
+      background: var(--ink);
+      color: var(--yellow);
+      font-family: 'Bangers', cursive;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: 4px;
+    }
+
+    .panel h3 {
+      font-family: 'Bangers', cursive;
+      font-size: 1.7rem;
+      letter-spacing: 0.8px;
+      color: var(--red);
+    }
+
+    .panel p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .panel-status {
+      margin-top: auto;
+      padding-top: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 2px solid var(--ink);
+      display: inline-block;
+    }
+
+    .status-dot.live { background: var(--green); }
+    .status-dot.next { background: var(--yellow); }
+    .status-dot.soon { background: var(--orange); }
+
+    /* Community CTA Box */
+    .community-box {
+      background: var(--blue);
+      color: #fff;
+      border: 4px solid var(--ink);
+      border-radius: 20px;
+      box-shadow: 8px 8px 0 var(--ink);
+      padding: 40px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .community-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 2px, transparent 2px);
+      background-size: 16px 16px;
+      pointer-events: none;
+    }
+
+    .community-copy {
+      position: relative;
+      max-width: 560px;
+    }
+
+    .community-copy h2 {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      letter-spacing: 1px;
+      text-shadow: 3px 3px 0 var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .community-copy p {
+      font-size: 1.02rem;
+      line-height: 1.5;
+    }
+
+    .social-pills {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .social-btn {
+      background: #fff;
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 12px 18px;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--yellow);
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--ink);
+    }
+
+    .social-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--ink);
+      color: #fff;
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer-logo {
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+      color: var(--yellow);
+      letter-spacing: 1.5px;
+    }
+
+    .footer p {
+      font-size: 0.9rem;
+      color: #d6d6d6;
+      max-width: 620px;
+      line-height: 1.5;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-links a {
+      color: var(--yellow-light);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Comic Confetti Particles */
+    .burst-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-family: 'Bangers', cursive;
+      font-size: 1.25rem;
+      letter-spacing: 1px;
+      color: var(--red);
+      text-shadow:
+        -1.5px -1.5px 0 #fff,
+         1.5px -1.5px 0 #fff,
+        -1.5px  1.5px 0 #fff,
+         1.5px  1.5px 0 #fff,
+         2px    2px   0 var(--ink);
+      animation: burstFly 0.95s ease-out forwards;
+    }
+
+    @keyframes burstFly {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.7) rotate(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(1.25) rotate(var(--rot));
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .countdown,
+      .notify-form {
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .features,
+      .comic-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 12px;
+        border-top: 3px solid var(--ink);
+        gap: 14px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-cta {
+        padding: 8px 14px;
+        font-size: 0.9rem;
+      }
+
+      .community-box {
+        padding: 28px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .notify-form {
+        flex-direction: column;
+        padding: 8px;
+      }
+
+      .notify-form button {
+        width: 100%;
+      }
+
+      .time-box {
+        min-width: 62px;
+        padding: 8px 6px;
+      }
+
+      .bubble {
+        right: 0;
+        top: 6px;
+        font-size: 0.8rem;
+        padding: 7px 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#home" class="logo">MEMÍN PINGUÍN</a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#features">What's Coming</a>
+      <a href="#roadmap">Story Arc</a>
+      <a href="#community">Community</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#notify" class="nav-cta" id="navNotifyBtn">Notify Me!</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- Comic Ticker -->
+  <div class="comic-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>★ OFFICIAL WEBSITE LAUNCHING SOON</span>
+      <span class="ticker-dot">●</span>
+      <span>CLASSIC COMIC SPIRIT, BRAND-NEW HOME</span>
+      <span class="ticker-dot">●</span>
+      <span>JOIN THE VIP LAUNCH LIST FOR EARLY PREVIEWS</span>
+      <span class="ticker-dot">●</span>
+      <span>MEMÍN PINGUÍN IS ALMOST HERE!</span>
+      <span class="ticker-dot">●</span>
+      <span>★ OFFICIAL WEBSITE LAUNCHING SOON</span>
+      <span class="ticker-dot">●</span>
+      <span>CLASSIC COMIC SPIRIT, BRAND-NEW HOME</span>
+      <span class="ticker-dot">●</span>
+      <span>JOIN THE VIP LAUNCH LIST FOR EARLY PREVIEWS</span>
+      <span class="ticker-dot">●</span>
+      <span>MEMÍN PINGUÍN IS ALMOST HERE!</span>
+      <span class="ticker-dot">●</span>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="badge">✨ EDITION #01 — COMING SOON!</div>
+          <h1>
+            THE LEGEND RETURNS IN <span>FULL COLOR!</span>
+          </h1>
+          <p>
+            We're putting the final ink on the brand-new <strong>Memín Pinguín</strong> digital home.
+            Get ready for classic comic vibes, interactive fun, community drops, and exclusive launch surprises.
+          </p>
+
+          <div class="countdown-label">⏳ Countdown to Official Launch</div>
+          <div class="countdown" id="countdown" role="timer" aria-live="polite">
+            <div class="time-box">
+              <span class="num" id="days">00</span>
+              <span class="lbl">Days</span>
+            </div>
+            <span class="colon" aria-hidden="true">:</span>
+            <div class="time-box">
+              <span class="num" id="hours">00</span>
+              <span class="lbl">Hours</span>
+            </div>
+            <span class="colon" aria-hidden="true">:</span>
+            <div class="time-box">
+              <span class="num" id="minutes">00</span>
+              <span class="lbl">Mins</span>
+            </div>
+            <span class="colon" aria-hidden="true">:</span>
+            <div class="time-box" id="secBox">
+              <span class="num" id="seconds">00</span>
+              <span class="lbl">Secs</span>
+            </div>
+          </div>
+
+          <form class="notify-form" id="notify" novalidate>
+            <input
+              type="email"
+              id="emailInput"
+              name="email"
+              placeholder="Enter your email for VIP launch alerts..."
+              aria-label="Email address"
+              autocomplete="email"
+              required
+            />
+            <button type="submit">Notify Me!</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+          <div class="waitlist-meta" id="waitlistMeta">🔥 Join fans waiting for Issue #1 — zero spam, pure comic fun.</div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-logo-stack">MEMÍN<br />PINGUÍN</div>
+
+          <div
+            class="char-circle"
+            id="charCircle"
+            role="button"
+            tabindex="0"
+            aria-label="Interactive Memín Pinguín mascot badge — click for a comic quote"
+          >
+            <!-- Place your own character artwork named "memin.png" in the same folder to auto-display it -->
+            <img
+              src="memin.png"
+              alt="Memín Pinguín official character"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="char-fallback">
+              <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Comic starburst -->
+                <polygon
+                  points="120,8 142,46 184,26 178,70 224,78 194,112 228,144 184,154 196,198 152,186 138,230 112,194 74,220 76,174 32,174 56,136 16,110 58,92 42,48 86,62 96,18"
+                  fill="#FFC300"
+                  stroke="#111111"
+                  stroke-width="6"
+                  stroke-linejoin="round"
+                />
+                <!-- Inner badge circle -->
+                <circle cx="120" cy="120" r="68" fill="#D9261C" stroke="#111111" stroke-width="6" />
+                <circle cx="120" cy="120" r="56" fill="#2B7BB9" stroke="#111111" stroke-width="4" />
+                <!-- Comic Cap Icon -->
+                <path d="M74 118 C74 84, 166 84, 166 118 Z" fill="#FFC300" stroke="#111111" stroke-width="5" />
+                <path d="M68 118 Q120 105 184 124 Q124 134 68 118 Z" fill="#D9261C" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
+                <circle cx="120" cy="86" r="7" fill="#FFF8E7" stroke="#111111" stroke-width="4" />
+                <!-- Smile / Emblem Banner -->
+                <rect x="64" y="138" width="112" height="32" rx="10" fill="#FFF8E7" stroke="#111111" stroke-width="5" />
+                <text
+                  x="120"
+                  y="161"
+                  text-anchor="middle"
+                  font-family="Bangers, cursive"
+                  font-size="22"
+                  letter-spacing="1.5"
+                  fill="#111111"
+                >COMING SOON!</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="bubble" id="speechBubble">¡Hola amigos! Ready?</div>
+          <div class="char-hint">👆 Tap the emblem for a comic pop!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-wrap" id="features">
+      <div class="section-head">
+        <div class="section-kicker">Sneak Peek</div>
+        <h2>What's Inside the New Website?</h2>
+        <p>Packed with bold comic art, playful energy, and everything fans need to celebrate Memín Pinguín online.</p>
+      </div>
+
+      <div class="features">
+        <article class="card yellow">
+          <div class="card-bubble">Issue #1</div>
+          <div class="card-icon" aria-hidden="true">🎨</div>
+          <h3>Classic Comic Energy</h3>
+          <p>
+            Bold ink outlines, vibrant retro halftone panels, and playful storytelling crafted to honor the unmistakable charm and humor of Memín Pinguín.
+          </p>
+        </article>
+
+        <article class="card red">
+          <div class="card-bubble">Exclusive</div>
+          <div class="card-icon" aria-hidden="true">🎁</div>
+          <h3>VIP Launch Surprises</h3>
+          <p>
+            Early subscribers get first dibs on sneak peeks, collectible digital art, special launch announcements, and community-only perks.
+          </p>
+        </article>
+
+        <article class="card blue">
+          <div class="card-bubble">Together</div>
+          <div class="card-icon" aria-hidden="true">🌍</div>
+          <h3>Global Fan Club</h3>
+          <p>
+            Connect with fellow fans, share memes and artwork, vote on upcoming features, and help shape the next chapter of the Memín Pinguín universe.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Story Arc / Roadmap Section -->
+    <section class="roadmap-section" id="roadmap">
+      <div class="section-wrap">
+        <div class="section-head">
+          <div class="section-kicker">Launch Comic Strip</div>
+          <h2>Our 3-Panel Road to Launch</h2>
+          <p>Follow the action from first teaser all the way to grand opening day.</p>
+        </div>
+
+        <div class="comic-strip">
+          <div class="panel">
+            <span class="panel-tag">PANEL 01</span>
+            <h3>The Teaser Drops</h3>
+            <p>
+              Official Coming Soon headquarters goes live with the countdown clock, VIP waitlist signup, and first community channels.
+            </p>
+            <div class="panel-status">
+              <span class="status-dot live"></span> Now Live
+            </div>
+          </div>
+
+          <div class="panel">
+            <span class="panel-tag">PANEL 02</span>
+            <h3>Artwork &amp; Previews</h3>
+            <p>
+              Unlock behind-the-scenes comic panels, character showcases, and early community events before the countdown hits zero.
+            </p>
+            <div class="panel-status">
+              <span class="status-dot next"></span> Up Next
+            </div>
+          </div>
+
+          <div class="panel">
+            <span class="panel-tag">PANEL 03</span>
+            <h3>Grand Official Launch</h3>
+            <p>
+              Full interactive website opens its doors to the world with exclusive drops, lore highlights, and nonstop comic fun!
+            </p>
+            <div class="panel-status">
+              <span class="status-dot soon"></span> Coming Soon
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="section-wrap" id="community">
+      <div class="community-box">
+        <div class="community-copy">
+          <h2>Don't Miss a Single Panel!</h2>
+          <p>
+            Hang out with the crew while we finish sketching the launch. Follow our official channels or share this page with a friend.
+          </p>
+        </div>
+
+        <div class="social-pills">
+          <a href="#notify" class="social-btn" aria-label="Join Telegram community">✈️ Telegram</a>
+          <a href="#notify" class="social-btn" aria-label="Follow on X / Twitter">𝕏 Twitter</a>
+          <a href="#notify" class="social-btn" aria-label="Follow on Instagram">📸 Instagram</a>
+          <button type="button" class="social-btn" id="shareBtn">🔗 Share Page</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">MEMÍN PINGUÍN</div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#features">What's Coming</a>
+        <a href="#roadmap">Story Arc</a>
+        <a href="#community">Community</a>
+      </div>
+      <p>© <span id="year">2026</span> Memín Pinguín. All rights reserved. Stay tuned for the official launch!</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // ============================================================
+      // 1. COUNTDOWN TIMER
+      // Customize your exact launch date below (ISO 8601 format):
+      // ============================================================
+      const CONFIGURED_LAUNCH = new Date('2027-02-01T00:00:00Z').getTime();
+      const nowInit = Date.now();
+      const targetTime =
+        CONFIGURED_LAUNCH > nowInit
+          ? CONFIGURED_LAUNCH
+          : nowInit + 30 * 24 * 60 * 60 * 1000;
+
+      const daysEl = document.getElementById('days');
+      const hoursEl = document.getElementById('hours');
+      const minsEl = document.getElementById('minutes');
+      const secsEl = document.getElementById('seconds');
+      const secBox = document.getElementById('secBox');
+
+      function pad(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const diff = Math.max(0, targetTime - Date.now());
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const m = Math.floor((diff / (1000 * 60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+
+        daysEl.textContent = pad(d);
+        hoursEl.textContent = pad(h);
+        minsEl.textContent = pad(m);
+        secsEl.textContent = pad(s);
+
+        secBox.classList.add('tick');
+        setTimeout(() => secBox.classList.remove('tick'), 150);
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // ============================================================
+      // 2. COMIC BURST ANIMATION HELPER
+      // ============================================================
+      const COMIC_WORDS = ['POW!', 'BAM!', 'BOOM!', 'ZAP!', '¡OLE!', '★'];
+
+      function spawnComicBurst(x, y, count = 6) {
+        for (let i = 0; i < count; i++) {
+          const el = document.createElement('span');
+          el.className = 'burst-particle';
+          el.textContent = COMIC_WORDS[Math.floor(Math.random() * COMIC_WORDS.length)];
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+          const dist = 55 + Math.random() * 65;
+          const tx = Math.cos(angle) * dist + 'px';
+          const ty = Math.sin(angle) * dist - 20 + 'px';
+          const rot = (Math.random() * 40 - 20).toFixed(0) + 'deg';
+
+          el.style.left = x + 'px';
+          el.style.top = y + 'px';
+          el.style.setProperty('--tx', tx);
+          el.style.setProperty('--ty', ty);
+          el.style.setProperty('--rot', rot);
+
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), 980);
+        }
+      }
+
+      // ============================================================
+      // 3. INTERACTIVE CHARACTER CIRCLE & SPEECH BUBBLE
+      // ============================================================
+      const charCircle = document.getElementById('charCircle');
+      const speechBubble = document.getElementById('speechBubble');
+      const quotes = [
+        '¡Hola amigos! Ready?',
+        '¡Próximamente! Big launch ahead!',
+        '¡POW! Classic vibes, fresh site!',
+        'Sign up for the VIP list! ✨',
+        'Something awesome is brewing! 🔥'
+      ];
+      let quoteIndex = 0;
+
+      function triggerMascotPop(event) {
+        quoteIndex = (quoteIndex + 1) % quotes.length;
+        speechBubble.textContent = quotes[quoteIndex];
+
+        charCircle.classList.remove('pop');
+        void charCircle.offsetWidth;
+        charCircle.classList.add('pop');
+
+        const rect = charCircle.getBoundingClientRect();
+        const cx = event && event.clientX ? event.clientX : rect.left + rect.width / 2;
+        const cy = event && event.clientY ? event.clientY : rect.top + rect.height / 2;
+        spawnComicBurst(cx, cy, 5);
+      }
+
+      charCircle.addEventListener('click', triggerMascotPop);
+      charCircle.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          triggerMascotPop();
+        }
+      });
+
+      // ============================================================
+      // 4. NOTIFY ME FORM (with validation + localStorage persistence)
+      // ============================================================
+      const notifyForm = document.getElementById('notify');
+      const emailInput = document.getElementById('emailInput');
+      const formMsg = document.getElementById('formMsg');
+      const waitlistMeta = document.getElementById('waitlistMeta');
+      const STORAGE_KEY = 'memin_pinguin_waitlist_v1';
+
+      function getSavedEmails() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        } catch {
+          return [];
+        }
+      }
+
+      function saveEmail(email) {
+        try {
+          const list = getSavedEmails();
+          if (!list.includes(email)) {
+            list.push(email);
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+          }
+        } catch {
+          // Ignore storage restrictions
+        }
+      }
+
+      notifyForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = emailInput.value.trim().toLowerCase();
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+        formMsg.classList.remove('success', 'error');
+
+        if (!emailPattern.test(email)) {
+          formMsg.textContent = '⚠️ Oops! Please enter a valid email address.';
+          formMsg.classList.add('error');
+          emailInput.focus();
+          return;
+        }
+
+        const existing = getSavedEmails();
+        if (existing.includes(email)) {
+          formMsg.textContent = '⭐ You are already on the VIP launch list! Stay tuned!';
+          formMsg.classList.add('success');
+          return;
+        }
+
+        saveEmail(email);
+        formMsg.textContent = '🎉 ¡BOOM! You’re on the VIP launch list. See you on launch day!';
+        formMsg.classList.add('success');
+        waitlistMeta.textContent = '✅ Spot reserved! We’ll ping you the moment we go live.';
+        emailInput.value = '';
+
+        const rect = notifyForm.getBoundingClientRect();
+        spawnComicBurst(rect.left + rect.width * 0.75, rect.top, 7);
+      });
+
+      // Focus input when clicking top "Notify Me!" button
+      document.getElementById('navNotifyBtn').addEventListener('click', () => {
+        setTimeout(() => emailInput.focus(), 350);
+      });
+
+      // ============================================================
+      // 5. MOBILE MENU & ACTIVE NAV HIGHLIGHT
+      // ============================================================
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('navLinks');
+      const navAnchors = Array.from(navLinks.querySelectorAll('a'));
+
+      menuToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.textContent = isOpen ? '✕' : '☰';
+      });
+
+      navAnchors.forEach((link) => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.textContent = '☰';
+        });
+      });
+
+      const sections = navAnchors
+        .map((a) => document.querySelector(a.getAttribute('href')))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = '#' + entry.target.id;
+                navAnchors.forEach((a) => {
+                  a.classList.toggle('active', a.getAttribute('href') === id);
+                });
+              }
+            });
+          },
+          { rootMargin: '-40% 0px -50% 0px' }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+
+      // ============================================================
+      // 6. SHARE BUTTON & DYNAMIC YEAR
+      // ============================================================
+      const shareBtn = document.getElementById('shareBtn');
+      shareBtn.addEventListener('click', async () => {
+        const shareData = {
+          title: 'Memín Pinguín — Official Website Coming Soon',
+          text: 'The official Memín Pinguín website is launching soon!',
+          url: window.location.href
+        };
+
+        if (navigator.share) {
+          try {
+            await navigator.share(shareData);
+            return;
+          } catch {
+            // Fall through to clipboard copy if cancelled
+          }
+        }
+
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          const original = shareBtn.textContent;
+          shareBtn.textContent = '✅ Link Copied!';
+          setTimeout(() => {
+            shareBtn.textContent = original;
+          }, 2000);
+        } catch {
+          shareBtn.textContent = '📋 Copy URL from browser!';
+          setTimeout(() => {
+            shareBtn.textContent = '🔗 Share Page';
+          }, 2200);
+        }
+      });
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
