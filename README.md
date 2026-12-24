@@ -1,20 +1,20 @@
-# Memín Pinguín ($MEMIN) — Website Peluncuran Meme Coin
+# Memín Pinguín ($MEMIN) — Official Meme Coin Launch Website
 
-Website resmi bergaya komik klasik untuk peluncuran meme coin **Memín Pinguín ($MEMIN)**.
+Classic comic-book styled launch website for the **Memín Pinguín ($MEMIN)** meme coin.
 
 ## Live Website
 
 https://nevenblue.github.io/memin-pinguin/
 
-## Fitur Utama
+## Key Features
 
-- **Desain Komik Klasik**: Hero sunburst kuning keemasan dengan aksen halftone, artwork resmi Memín Pinguín (`assets/memin-hero.png`), efek kilatan komik, dan 3 kartu ikonik (Kuning, Merah, Biru) dengan *speech bubble*.
-- **Countdown Peluncuran Live**: Hitung mundur `HARI : JAM : MENIT : DETIK` secara real-time.
-- **Form Whitelist & Notifikasi**: Validasi email, penyimpanan `localStorage`, dan animasi partikel komik.
-- **Fitur Meme Coin**: Kotak salin Contract Address (`CA`), rincian Tokenomics (`1B $MEMIN`, `0% Tax`, `LP Locked`), panduan 4 langkah **Cara Beli**, **Roadmap 3 Episode**, dan tombol **Komunitas**.
+- **Classic Comic Design**: Golden yellow sunburst hero with halftone accents, transparent official Memín Pinguín artwork (`assets/memin-hero.png`), comic action sparks, and 3 signature cards (Yellow, Red, Blue) with speech bubbles.
+- **Live Launch Countdown**: Real-time `DAYS : HOURS : MINS : SECS` countdown timer.
+- **Whitelist Notification Form**: Email validation, `localStorage` persistence, and comic burst animations.
+- **Meme Coin Launch Sections**: Copyable Contract Address (`CA`), Tokenomics (`1B $MEMIN`, `0% Tax`, `LP Locked`), 4-step **How to Buy** guide, **3-Episode Roadmap**, and **Community** links.
 
-## Cara Kustomisasi Cepat
+## Quick Customization
 
-1. **Tanggal Launch & Contract Address (`CA`)**: Ubah konstanta `CONFIGURED_LAUNCH` dan `OFFICIAL_CA` di bagian `<script>` pada `index.html`.
-2. **Gambar Maskot**: Ganti file `assets/memin-hero.png` (dan `assets/memin-og.jpg` untuk preview link/favicon) jika ingin menggunakan ilustrasi lain.
-3. **Link Sosial Media**: Perbarui tautan Telegram, X/Twitter, dan Instagram di navbar dan section `#komunitas` pada `index.html`.
+1. **Launch Date & Contract Address (`CA`)**: Update `CONFIGURED_LAUNCH` and `OFFICIAL_CA` in the `<script>` section of `index.html`.
+2. **Artwork**: Replace `assets/memin-hero.png` (and `assets/memin-og.jpg` for link previews/favicon) anytime.
+3. **Social Links**: Update the Telegram, X/Twitter, and Instagram links in the navbar and `#community` section of `index.html`.
