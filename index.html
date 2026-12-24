@@ -1,26 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Memín Pinguín — Official Website Coming Soon</title>
-  <meta name="description" content="The official Memín Pinguín website is launching soon! Join the VIP list for exclusive previews, classic comic nostalgia, and community updates." />
-  <meta property="og:title" content="Memín Pinguín — Official Website Coming Soon" />
-  <meta property="og:description" content="Classic comic energy meets a brand-new digital home. Sign up to be notified the moment we launch!" />
+  <title>Memín Pinguín ($MEMIN) — Peluncuran Meme Coin Resmi</title>
+  <meta name="description" content="Ikuti petualangan seru Meme Coin Memín Pinguín ($MEMIN)! Karakter komik legendaris kini hadir di Web3 dengan semangat komunitas, 0% pajak, dan peluncuran yang adil." />
+  <meta property="og:title" content="Memín Pinguín ($MEMIN) — Peluncuran Meme Coin Resmi" />
+  <meta property="og:description" content="Situs resmi peluncuran meme coin $MEMIN segera hadir! Daftar whitelist sekarang dan bersiap melesat bersama Memín dan kawan-kawan." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;600;700&family=Rubik:wght@700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --yellow: #FFC300;
-      --yellow-light: #FFD84D;
+      --yellow: #FFC815;
+      --yellow-light: #FFDA47;
       --red: #D9261C;
-      --orange: #F26419;
+      --orange: #F05A1E;
+      --orange-hover: #D94812;
       --blue: #2B7BB9;
-      --cream: #FFF8E7;
+      --cream: #FFFDF7;
       --ink: #111111;
-      --green: #22A06B;
+      --green: #1F9D63;
     }
 
     * {
@@ -35,14 +36,11 @@
 
     body {
       font-family: 'Fredoka', sans-serif;
-      background-color: var(--cream);
+      background-color: #ffffff;
       color: var(--ink);
       overflow-x: hidden;
-      background-image: radial-gradient(rgba(17, 17, 17, 0.05) 1.5px, transparent 1.5px);
-      background-size: 22px 22px;
     }
 
-    /* Accessible Focus */
     a:focus-visible,
     button:focus-visible,
     input:focus-visible,
@@ -51,221 +49,247 @@
       outline-offset: 4px;
     }
 
-    /* Navbar */
+    /* ================= NAVBAR ================= */
     .navbar {
       background: #ffffff;
-      border-bottom: 4px solid var(--ink);
-      padding: 14px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
+      border-bottom: 3px solid var(--ink);
       position: sticky;
       top: 0;
       z-index: 100;
     }
 
+    .navbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
     .logo {
       font-family: 'Bangers', cursive;
-      font-size: 2rem;
-      letter-spacing: 1px;
-      line-height: 0.9;
+      font-size: 1.55rem;
+      line-height: 0.84;
+      letter-spacing: 0.8px;
       color: var(--red);
-      text-shadow:
-        -2px -2px 0 var(--ink),
-         2px -2px 0 var(--ink),
-        -2px  2px 0 var(--ink),
-         2px  2px 0 var(--ink),
-         3px  3px 0 var(--ink);
+      text-align: center;
       text-decoration: none;
-      display: inline-block;
+      display: inline-flex;
+      flex-direction: column;
+      text-shadow:
+        -1.5px -1.5px 0 #fff,
+         1.5px -1.5px 0 #fff,
+        -1.5px  1.5px 0 #fff,
+         1.5px  1.5px 0 #fff,
+        -2.5px -2.5px 0 var(--ink),
+         2.5px -2.5px 0 var(--ink),
+        -2.5px  2.5px 0 var(--ink),
+         2.5px  2.5px 0 var(--ink),
+         3px    3px   0 var(--ink);
+      transform: rotate(-2deg);
       transition: transform 0.15s ease;
+      flex-shrink: 0;
     }
 
     .logo:hover {
-      transform: rotate(-2deg) scale(1.03);
+      transform: rotate(0deg) scale(1.04);
     }
 
     .nav-links {
       display: flex;
+      align-items: center;
       gap: 22px;
       flex-wrap: wrap;
-      align-items: center;
     }
 
     .nav-links a {
       text-decoration: none;
       color: var(--ink);
-      font-weight: 700;
-      font-size: 0.95rem;
+      font-weight: 600;
+      font-size: 0.94rem;
+      padding: 6px 2px;
+      position: relative;
       transition: color 0.15s ease;
     }
 
     .nav-links a:hover,
     .nav-links a.active {
       color: var(--orange);
-      text-decoration: underline;
-      text-underline-offset: 6px;
-      text-decoration-thickness: 3px;
     }
 
-    .nav-actions {
+    .nav-links a.active::after,
+    .nav-links a:hover::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 3px;
+      border-radius: 99px;
+      background: var(--orange);
+    }
+
+    .nav-right {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+
+    .nav-socials {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-socials a {
+      color: var(--ink);
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.15s ease, transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .nav-socials a:hover {
+      color: var(--orange);
+      background: #fff3e6;
+      transform: translateY(-2px);
+    }
+
+    .nav-socials svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
     }
 
     .nav-cta {
       background: var(--orange);
-      color: #fff;
+      color: #ffffff;
       font-weight: 700;
+      font-size: 0.9rem;
       padding: 10px 18px;
-      border: 3px solid var(--ink);
       border-radius: 10px;
-      box-shadow: 3px 3px 0 var(--ink);
+      border: 2px solid var(--ink);
+      box-shadow: 0 3px 0 var(--ink);
       text-decoration: none;
-      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
-      display: inline-block;
+      white-space: nowrap;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
     }
 
     .nav-cta:hover {
-      background: var(--red);
-      transform: translate(-1px, -1px);
-      box-shadow: 4px 4px 0 var(--ink);
+      background: var(--orange-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 0 var(--ink);
     }
 
     .nav-cta:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 var(--ink);
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 var(--ink);
     }
 
     .menu-toggle {
       display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 2.5px solid var(--ink);
       background: var(--yellow);
-      color: var(--ink);
-      border: 3px solid var(--ink);
-      border-radius: 8px;
-      box-shadow: 3px 3px 0 var(--ink);
-      width: 44px;
-      height: 44px;
-      font-size: 1.35rem;
+      box-shadow: 0 3px 0 var(--ink);
+      font-size: 1.25rem;
       font-weight: 700;
       cursor: pointer;
       align-items: center;
       justify-content: center;
     }
 
-    /* Ticker Banner */
-    .comic-ticker {
-      background: var(--ink);
-      color: var(--yellow);
-      border-bottom: 4px solid var(--ink);
-      overflow: hidden;
-      white-space: nowrap;
-      padding: 8px 0;
-      font-family: 'Bangers', cursive;
-      font-size: 1.15rem;
-      letter-spacing: 1.5px;
-    }
-
-    .ticker-track {
-      display: inline-flex;
-      gap: 36px;
-      animation: marquee 24s linear infinite;
-    }
-
-    .comic-ticker:hover .ticker-track {
-      animation-play-state: paused;
-    }
-
-    .ticker-dot {
-      color: var(--red);
-    }
-
-    @keyframes marquee {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-
-    /* Hero Section */
+    /* ================= HERO SECTION ================= */
     .hero {
       position: relative;
       background:
         repeating-conic-gradient(
-          from 0deg at 74% 52%,
-          var(--yellow) 0deg 12deg,
-          var(--yellow-light) 12deg 24deg
+          from 0deg at 73% 52%,
+          var(--yellow) 0deg 10deg,
+          var(--yellow-light) 10deg 20deg
         );
-      border-bottom: 4px solid var(--ink);
-      padding: 56px 24px 68px;
+      border-bottom: 3.5px solid var(--ink);
+      padding: 46px 24px 56px;
       overflow: hidden;
     }
 
+    /* Orange halftone fade along left & right edges like the mockup */
     .hero::before {
       content: "";
       position: absolute;
       inset: 0;
-      background-image: radial-gradient(rgba(217, 38, 28, 0.16) 2px, transparent 2px);
-      background-size: 18px 18px;
+      background-image: radial-gradient(rgba(235, 102, 20, 0.28) 2px, transparent 2px);
+      background-size: 14px 14px;
+      -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.08) 28%, rgba(0, 0, 0, 0.08) 72%, rgba(0, 0, 0, 0.9) 100%);
+      mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.08) 28%, rgba(0, 0, 0, 0.08) 72%, rgba(0, 0, 0, 0.9) 100%);
       pointer-events: none;
     }
 
     .hero-inner {
       position: relative;
-      max-width: 1120px;
+      z-index: 2;
+      max-width: 1140px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 40px;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 32px;
       align-items: center;
     }
 
     .badge {
       display: inline-block;
-      background: #fff;
+      background: #ffffff;
+      color: var(--ink);
       border: 3px solid var(--ink);
       box-shadow: 4px 4px 0 var(--ink);
-      padding: 6px 14px;
+      padding: 7px 16px;
       font-weight: 700;
-      font-size: 1rem;
+      font-size: 1.05rem;
       transform: rotate(-1.5deg);
       margin-bottom: 18px;
+      border-radius: 4px;
     }
 
     .hero h1 {
-      font-family: 'Bangers', cursive;
-      font-size: clamp(2.8rem, 5.2vw, 4.5rem);
-      line-height: 1.02;
-      letter-spacing: 1.2px;
-      margin-bottom: 16px;
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2.15rem, 4.1vw, 3.35rem);
+      line-height: 1.08;
+      letter-spacing: -0.5px;
       text-transform: uppercase;
+      margin-bottom: 16px;
+      color: var(--ink);
     }
 
     .hero h1 span {
       color: var(--red);
-      text-shadow:
-        -2px -2px 0 var(--ink),
-         2px -2px 0 var(--ink),
-        -2px  2px 0 var(--ink),
-         2px  2px 0 var(--ink),
-         3px  3px 0 var(--ink);
+      display: inline-block;
     }
 
-    .hero p {
-      font-size: 1.08rem;
+    .hero-desc {
+      font-size: 1.02rem;
       line-height: 1.55;
-      max-width: 520px;
-      margin-bottom: 24px;
+      max-width: 500px;
+      margin-bottom: 22px;
+      color: #1f1b10;
       font-weight: 500;
     }
 
     .countdown-label {
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
       letter-spacing: 0.6px;
-      margin-bottom: 10px;
       text-transform: uppercase;
+      margin-bottom: 10px;
+      color: var(--ink);
     }
 
     .countdown {
@@ -273,18 +297,18 @@
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
-      margin-bottom: 26px;
+      margin-bottom: 22px;
     }
 
     .time-box {
-      background: #fff;
-      border: 3px solid var(--ink);
+      background: #ffffff;
+      border: 2.5px solid var(--ink);
       border-radius: 10px;
-      box-shadow: 4px 4px 0 var(--ink);
-      min-width: 72px;
-      padding: 10px 8px;
+      box-shadow: 0 4px 0 var(--ink);
+      min-width: 66px;
+      padding: 9px 8px 8px;
       text-align: center;
-      transition: transform 0.15s ease;
+      transition: transform 0.14s ease;
     }
 
     .time-box.tick {
@@ -292,33 +316,42 @@
     }
 
     .time-box .num {
-      font-family: 'Bangers', cursive;
-      font-size: 2.1rem;
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: 1.7rem;
       line-height: 1;
       display: block;
-      letter-spacing: 1px;
+      color: var(--ink);
     }
 
     .time-box .lbl {
-      font-size: 0.7rem;
+      font-size: 0.66rem;
       font-weight: 700;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
       text-transform: uppercase;
+      color: #444;
+      margin-top: 3px;
+      display: block;
     }
 
     .colon {
-      font-family: 'Bangers', cursive;
-      font-size: 2rem;
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: 1.7rem;
+      color: var(--ink);
+      line-height: 1;
     }
 
+    /* Notify bar matching mockup */
     .notify-form {
       display: flex;
-      max-width: 490px;
-      background: #fff;
-      border: 3px solid var(--ink);
+      align-items: center;
+      max-width: 470px;
+      background: #ffffff;
+      border: 2.5px solid var(--ink);
       border-radius: 12px;
-      box-shadow: 4px 4px 0 var(--ink);
-      padding: 6px;
+      box-shadow: 0 4px 0 var(--ink);
+      padding: 5px;
       gap: 6px;
     }
 
@@ -326,29 +359,34 @@
       flex: 1;
       border: none;
       outline: none;
-      padding: 10px 12px;
+      padding: 10px 14px;
       font-family: 'Fredoka', sans-serif;
-      font-size: 1rem;
+      font-size: 0.96rem;
+      color: var(--ink);
       background: transparent;
       min-width: 0;
     }
 
+    .notify-form input::placeholder {
+      color: #777;
+    }
+
     .notify-form button {
       background: var(--orange);
-      color: #fff;
-      border: 3px solid var(--ink);
+      color: #ffffff;
+      border: none;
       border-radius: 8px;
-      padding: 10px 18px;
+      padding: 11px 18px;
       font-family: 'Fredoka', sans-serif;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       cursor: pointer;
       white-space: nowrap;
-      transition: transform 0.1s ease, background-color 0.15s ease;
+      transition: background-color 0.15s ease, transform 0.1s ease;
     }
 
     .notify-form button:hover {
-      background: var(--red);
+      background: var(--orange-hover);
     }
 
     .notify-form button:active {
@@ -356,40 +394,92 @@
     }
 
     .form-msg {
-      margin-top: 10px;
+      margin-top: 9px;
       font-weight: 700;
-      font-size: 0.95rem;
-      min-height: 24px;
-      color: var(--ink);
+      font-size: 0.9rem;
+      min-height: 22px;
     }
 
-    .form-msg.success {
-      color: #0b5d3b;
-    }
+    .form-msg.success { color: #0b5d3b; }
+    .form-msg.error { color: var(--red); }
 
-    .form-msg.error {
-      color: var(--red);
-    }
-
-    .waitlist-meta {
-      margin-top: 6px;
-      font-size: 0.85rem;
+    /* Compact Contract Address strip right below form */
+    .ca-strip {
+      margin-top: 10px;
+      max-width: 470px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      padding: 7px 10px 7px 14px;
+      font-size: 0.84rem;
       font-weight: 600;
-      opacity: 0.85;
     }
 
-    /* Character Showcase */
+    .ca-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .ca-text strong {
+      color: var(--red);
+      margin-right: 4px;
+    }
+
+    .ca-copy-btn {
+      background: var(--yellow);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 7px;
+      padding: 4px 10px;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .ca-copy-btn:hover {
+      background: #fff;
+    }
+
+    .hero-pills {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mini-pill {
+      background: rgba(17, 17, 17, 0.9);
+      color: var(--yellow);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    /* ================= HERO VISUAL (MOCKUP MATCH) ================= */
     .hero-visual {
+      position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
-      position: relative;
+      justify-content: center;
+      padding: 16px 24px 8px;
     }
 
     .hero-logo-stack {
       font-family: 'Bangers', cursive;
-      font-size: clamp(2.6rem, 4.5vw, 3.8rem);
-      line-height: 0.88;
+      font-size: clamp(3rem, 5.2vw, 4.5rem);
+      line-height: 0.82;
+      letter-spacing: 2px;
       text-align: center;
       color: var(--red);
       text-shadow:
@@ -397,37 +487,56 @@
          3px -3px 0 #fff,
         -3px  3px 0 #fff,
          3px  3px 0 #fff,
-         0   -3px 0 #fff,
-         0    3px 0 #fff,
-        -3px  0   0 #fff,
-         3px  0   0 #fff,
-         5px  5px 0 var(--ink);
-      margin-bottom: -18px;
-      z-index: 2;
-      transform: rotate(-2deg);
+         0   -3.5px 0 #fff,
+         0    3.5px 0 #fff,
+        -3.5px 0   0 #fff,
+         3.5px 0   0 #fff,
+        -5px -5px 0 var(--ink),
+         5px -5px 0 var(--ink),
+        -5px  5px 0 var(--ink),
+         5px  5px 0 var(--ink),
+         6px  7px 0 var(--ink);
+      margin-bottom: -34px;
+      z-index: 5;
+      transform: rotate(-3deg);
       user-select: none;
     }
 
-    .char-circle {
-      width: min(360px, 85vw);
+    .mascot-stage {
+      position: relative;
+      width: min(370px, 84vw);
       aspect-ratio: 1 / 1;
-      border-radius: 50%;
-      background: var(--yellow);
-      border: 6px solid var(--ink);
-      box-shadow: 8px 8px 0 var(--ink);
-      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+
+    /* Surrounding comic sparks SVG */
+    .comic-sparks {
+      position: absolute;
+      inset: -16%;
+      width: 132%;
+      height: 132%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .char-circle {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: var(--yellow);
+      border: 5.5px solid var(--ink);
+      box-shadow: 0 8px 0 rgba(17, 17, 17, 0.18);
+      overflow: hidden;
       position: relative;
+      z-index: 3;
       cursor: pointer;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      user-select: none;
+      transition: transform 0.2s ease;
     }
 
     .char-circle:hover {
       transform: scale(1.03) rotate(1deg);
-      box-shadow: 10px 10px 0 var(--ink);
     }
 
     .char-circle.pop {
@@ -436,8 +545,8 @@
 
     @keyframes comicPop {
       0% { transform: scale(1); }
-      40% { transform: scale(1.08) rotate(-3deg); }
-      70% { transform: scale(0.97) rotate(2deg); }
+      40% { transform: scale(1.07) rotate(-2.5deg); }
+      75% { transform: scale(0.98) rotate(1.5deg); }
       100% { transform: scale(1); }
     }
 
@@ -445,79 +554,177 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 22%;
       display: block;
     }
 
-    .char-fallback {
-      width: 100%;
-      height: 100%;
-      display: none;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      background: radial-gradient(circle at 50% 45%, #FFF8E7 0%, var(--yellow-light) 55%, var(--orange) 100%);
-      padding: 20px;
-      position: relative;
-    }
-
-    .char-fallback svg {
-      width: 82%;
-      height: 82%;
-      filter: drop-shadow(4px 4px 0 var(--ink));
-    }
-
-    .char-hint {
-      margin-top: 14px;
-      background: #fff;
-      border: 3px solid var(--ink);
+    .mascot-toast {
+      position: absolute;
+      bottom: -8px;
+      right: -6px;
+      z-index: 6;
+      background: #ffffff;
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
       border-radius: 999px;
-      padding: 5px 14px;
+      padding: 7px 14px;
       font-size: 0.82rem;
       font-weight: 700;
       box-shadow: 3px 3px 0 var(--ink);
-    }
-
-    .bubble {
-      position: absolute;
-      top: 14px;
-      right: 4px;
-      background: #fff;
-      border: 3px solid var(--ink);
-      border-radius: 20px;
-      padding: 9px 15px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      box-shadow: 3px 3px 0 var(--ink);
-      z-index: 3;
       animation: float 3s ease-in-out infinite;
-      max-width: 190px;
+      max-width: 210px;
       text-align: center;
-    }
-
-    .bubble::after {
-      content: "";
-      position: absolute;
-      bottom: -10px;
-      left: 24px;
-      width: 14px;
-      height: 14px;
-      background: #fff;
-      border-right: 3px solid var(--ink);
-      border-bottom: 3px solid var(--ink);
-      transform: rotate(45deg);
     }
 
     @keyframes float {
       0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
+      50% { transform: translateY(-5px); }
     }
 
-    /* Section Header Helper */
-    .section-wrap {
-      max-width: 1120px;
+    /* ================= 3 SIGNATURE CARDS (MOCKUP MATCH) ================= */
+    .cards-section {
+      background: #ffffff;
+      padding: 48px 24px 60px;
+    }
+
+    .cards-grid {
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 60px 24px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .feature-card {
+      position: relative;
+      border: 3.5px solid var(--ink);
+      border-radius: 18px;
+      box-shadow: 0 6px 0 var(--ink);
+      padding: 28px 22px 24px;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 0 var(--ink);
+    }
+
+    .feature-card.yellow {
+      background: linear-gradient(160deg, #FFD428 0%, #FFC300 100%);
+      color: var(--ink);
+    }
+
+    .feature-card.red {
+      background: linear-gradient(160deg, #E53024 0%, #C71F15 100%);
+      color: #ffffff;
+    }
+
+    .feature-card.blue {
+      background: linear-gradient(160deg, #3589C9 0%, #246DA6 100%);
+      color: #ffffff;
+    }
+
+    .speech-bubble {
+      position: absolute;
+      top: -24px;
+      right: 12px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      border-radius: 50%;
+      padding: 10px 14px;
+      font-size: 0.72rem;
+      line-height: 1.2;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 2px 3px 0 var(--ink);
+      max-width: 125px;
+      z-index: 4;
+    }
+
+    .speech-bubble::after {
+      content: "";
+      position: absolute;
+      bottom: -8px;
+      left: 26px;
+      width: 12px;
+      height: 12px;
+      background: #ffffff;
+      border-right: 2.5px solid var(--ink);
+      border-bottom: 2.5px solid var(--ink);
+      transform: rotate(45deg);
+    }
+
+    .feature-card h3 {
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: 1.38rem;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      padding-right: 70px;
+    }
+
+    .feature-card.red h3,
+    .feature-card.blue h3 {
+      text-shadow: 2px 2px 0 rgba(17, 17, 17, 0.35);
+    }
+
+    .feature-card p {
+      font-size: 0.94rem;
+      line-height: 1.5;
+      font-weight: 500;
+      max-width: 78%;
+    }
+
+    .card-footer-row {
+      margin-top: 16px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-tag {
+      background: #ffffff;
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    .card-art {
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+      filter: drop-shadow(2px 3px 0 var(--ink));
+    }
+
+    /* ================= SHARED SECTION STYLES ================= */
+    .section-band {
+      padding: 64px 24px;
+      border-top: 3.5px solid var(--ink);
+    }
+
+    .section-band.cream {
+      background-color: var(--cream);
+      background-image: radial-gradient(rgba(17, 17, 17, 0.05) 1.5px, transparent 1.5px);
+      background-size: 20px 20px;
+    }
+
+    .section-band.white {
+      background: #ffffff;
+    }
+
+    .section-container {
+      max-width: 1140px;
+      margin: 0 auto;
     }
 
     .section-head {
@@ -528,213 +735,233 @@
     .section-kicker {
       display: inline-block;
       background: var(--yellow);
-      border: 3px solid var(--ink);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
       box-shadow: 3px 3px 0 var(--ink);
-      padding: 4px 14px;
-      font-size: 0.82rem;
+      padding: 5px 14px;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.8px;
+      transform: rotate(-1.2deg);
       margin-bottom: 12px;
-      transform: rotate(-1deg);
     }
 
     .section-head h2 {
-      font-family: 'Bangers', cursive;
-      font-size: clamp(2.2rem, 4vw, 3.2rem);
-      letter-spacing: 1.2px;
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
       text-transform: uppercase;
-      line-height: 1.05;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .section-head h2 span {
+      color: var(--red);
     }
 
     .section-head p {
-      max-width: 600px;
+      max-width: 620px;
       margin: 10px auto 0;
-      font-size: 1.02rem;
-      line-height: 1.5;
-      color: #2c2c2c;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #333;
     }
 
-    /* Feature Cards */
-    .features {
+    /* ================= TOKENOMICS ================= */
+    .tokenomics-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 26px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
     }
 
-    .card {
-      border: 4px solid var(--ink);
+    .stat-card {
+      background: #ffffff;
+      border: 3px solid var(--ink);
       border-radius: 16px;
-      padding: 32px 24px 26px;
-      box-shadow: 6px 6px 0 var(--ink);
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      box-shadow: 0 5px 0 var(--ink);
+      padding: 22px 18px;
+      text-align: center;
     }
 
-    .card:hover {
-      transform: translate(-3px, -3px);
-      box-shadow: 9px 9px 0 var(--ink);
+    .stat-val {
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: 1.65rem;
+      color: var(--red);
+      margin-bottom: 4px;
     }
 
-    .card.yellow {
-      background: var(--yellow);
-      color: var(--ink);
-    }
-
-    .card.red {
-      background: var(--red);
-      color: #fff;
-    }
-
-    .card.blue {
-      background: var(--blue);
-      color: #fff;
-    }
-
-    .card-bubble {
-      position: absolute;
-      top: -16px;
-      right: 16px;
-      background: #fff;
-      color: var(--ink);
-      border: 3px solid var(--ink);
-      border-radius: 999px;
-      padding: 4px 12px;
-      font-size: 0.78rem;
+    .stat-lbl {
+      font-size: 0.9rem;
       font-weight: 700;
-      box-shadow: 2px 2px 0 var(--ink);
-      text-transform: uppercase;
+      color: var(--ink);
     }
 
-    .card-icon {
-      width: 54px;
-      height: 54px;
-      border-radius: 14px;
-      background: #fff;
-      color: var(--ink);
+    .alloc-box {
+      background: #ffffff;
       border: 3px solid var(--ink);
-      box-shadow: 3px 3px 0 var(--ink);
+      border-radius: 18px;
+      box-shadow: 0 6px 0 var(--ink);
+      padding: 26px;
+    }
+
+    .alloc-bar {
+      height: 28px;
+      border-radius: 999px;
+      border: 3px solid var(--ink);
+      overflow: hidden;
+      display: flex;
+      margin-bottom: 18px;
+    }
+
+    .alloc-lp { width: 85%; background: var(--yellow); }
+    .alloc-comm { width: 10%; background: var(--red); }
+    .alloc-mkt { width: 5%; background: var(--blue); }
+
+    .alloc-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .legend-item {
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-size: 1.65rem;
+      gap: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
     }
 
-    .card h3 {
-      font-family: 'Bangers', cursive;
-      font-size: 1.95rem;
-      letter-spacing: 1px;
-      line-height: 1.05;
-      margin-top: 4px;
+    .legend-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 5px;
+      border: 2px solid var(--ink);
+      flex-shrink: 0;
     }
 
-    .card.red h3,
-    .card.blue h3 {
-      text-shadow: 2px 2px 0 var(--ink);
-    }
-
-    .card p {
-      font-size: 0.98rem;
-      line-height: 1.55;
-      font-weight: 500;
-      opacity: 0.96;
-    }
-
-    /* Comic Strip Roadmap Section */
-    .roadmap-section {
-      background: #ffffff;
-      border-top: 4px solid var(--ink);
-      border-bottom: 4px solid var(--ink);
-    }
-
-    .comic-strip {
+    /* ================= CARA BELI ================= */
+    .steps-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
     }
 
-    .panel {
+    .step-card {
       background: var(--cream);
-      border: 4px solid var(--ink);
-      box-shadow: 6px 6px 0 var(--ink);
+      border: 3px solid var(--ink);
+      border-radius: 16px;
+      box-shadow: 5px 5px 0 var(--ink);
       padding: 24px 20px;
-      position: relative;
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
 
-    .panel-tag {
+    .step-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--yellow);
+      border: 2.5px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-card h3 {
+      font-family: 'Rubik', sans-serif;
+      font-weight: 800;
+      font-size: 1.12rem;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    /* ================= ROADMAP ================= */
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .phase-card {
+      background: #ffffff;
+      border: 3.5px solid var(--ink);
+      border-radius: 16px;
+      box-shadow: 6px 6px 0 var(--ink);
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .phase-badge {
       align-self: flex-start;
       background: var(--ink);
       color: var(--yellow);
-      font-family: 'Bangers', cursive;
-      font-size: 1rem;
-      letter-spacing: 1px;
-      padding: 4px 12px;
-      border-radius: 4px;
+      font-family: 'Rubik', sans-serif;
+      font-weight: 800;
+      font-size: 0.8rem;
+      letter-spacing: 0.8px;
+      padding: 5px 12px;
+      border-radius: 6px;
     }
 
-    .panel h3 {
-      font-family: 'Bangers', cursive;
-      font-size: 1.7rem;
-      letter-spacing: 0.8px;
+    .phase-card h3 {
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: 1.3rem;
       color: var(--red);
     }
 
-    .panel p {
-      font-size: 0.95rem;
-      line-height: 1.5;
+    .phase-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.94rem;
+      line-height: 1.45;
     }
 
-    .panel-status {
-      margin-top: auto;
-      padding-top: 10px;
-      font-size: 0.82rem;
+    .phase-card li::before {
+      content: "★ ";
+      color: var(--orange);
       font-weight: 700;
-      text-transform: uppercase;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
     }
 
-    .status-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      border: 2px solid var(--ink);
-      display: inline-block;
-    }
-
-    .status-dot.live { background: var(--green); }
-    .status-dot.next { background: var(--yellow); }
-    .status-dot.soon { background: var(--orange); }
-
-    /* Community CTA Box */
-    .community-box {
+    /* ================= COMMUNITY BANNER ================= */
+    .community-banner {
       background: var(--blue);
-      color: #fff;
-      border: 4px solid var(--ink);
+      color: #ffffff;
+      border: 3.5px solid var(--ink);
       border-radius: 20px;
       box-shadow: 8px 8px 0 var(--ink);
       padding: 40px 32px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 28px;
+      gap: 24px;
       flex-wrap: wrap;
       position: relative;
       overflow: hidden;
     }
 
-    .community-box::before {
+    .community-banner::before {
       content: "";
       position: absolute;
       inset: 0;
-      background-image: radial-gradient(rgba(255, 255, 255, 0.14) 2px, transparent 2px);
+      background-image: radial-gradient(rgba(255, 255, 255, 0.16) 2px, transparent 2px);
       background-size: 16px 16px;
       pointer-events: none;
     }
@@ -745,64 +972,59 @@
     }
 
     .community-copy h2 {
-      font-family: 'Bangers', cursive;
-      font-size: clamp(2.1rem, 4vw, 3rem);
-      letter-spacing: 1px;
-      text-shadow: 3px 3px 0 var(--ink);
+      font-family: 'Rubik', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      text-transform: uppercase;
+      text-shadow: 2px 3px 0 rgba(17, 17, 17, 0.45);
       margin-bottom: 8px;
     }
 
     .community-copy p {
-      font-size: 1.02rem;
+      font-size: 1rem;
       line-height: 1.5;
     }
 
-    .social-pills {
+    .community-actions {
       position: relative;
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
     }
 
-    .social-btn {
-      background: #fff;
+    .comm-btn {
+      background: #ffffff;
       color: var(--ink);
-      border: 3px solid var(--ink);
+      border: 2.5px solid var(--ink);
       border-radius: 12px;
-      box-shadow: 4px 4px 0 var(--ink);
+      box-shadow: 0 4px 0 var(--ink);
       padding: 12px 18px;
       font-family: 'Fredoka', sans-serif;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       text-decoration: none;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+      transition: transform 0.12s ease, background-color 0.15s ease;
     }
 
-    .social-btn:hover {
+    .comm-btn:hover {
       background: var(--yellow);
-      transform: translate(-2px, -2px);
-      box-shadow: 6px 6px 0 var(--ink);
+      transform: translateY(-2px);
     }
 
-    .social-btn:active {
-      transform: translate(2px, 2px);
-      box-shadow: 2px 2px 0 var(--ink);
-    }
-
-    /* Footer */
+    /* ================= FOOTER ================= */
     .footer {
       background: var(--ink);
-      color: #fff;
-      padding: 36px 24px;
+      color: #ffffff;
+      padding: 40px 24px;
       text-align: center;
     }
 
     .footer-inner {
-      max-width: 1120px;
+      max-width: 960px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -810,18 +1032,11 @@
       gap: 14px;
     }
 
-    .footer-logo {
+    .footer-brand {
       font-family: 'Bangers', cursive;
       font-size: 2rem;
-      color: var(--yellow);
       letter-spacing: 1.5px;
-    }
-
-    .footer p {
-      font-size: 0.9rem;
-      color: #d6d6d6;
-      max-width: 620px;
-      line-height: 1.5;
+      color: var(--yellow);
     }
 
     .footer-links {
@@ -832,7 +1047,7 @@
     }
 
     .footer-links a {
-      color: var(--yellow-light);
+      color: #ffe066;
       text-decoration: none;
       font-weight: 600;
       font-size: 0.9rem;
@@ -842,7 +1057,16 @@
       text-decoration: underline;
     }
 
-    /* Comic Confetti Particles */
+    .disclaimer {
+      font-size: 0.8rem;
+      color: #b5b5b5;
+      line-height: 1.55;
+      max-width: 720px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 14px;
+    }
+
+    /* Comic Burst Particles */
     .burst-particle {
       position: fixed;
       pointer-events: none;
@@ -861,38 +1085,51 @@
     }
 
     @keyframes burstFly {
-      0% {
-        opacity: 1;
-        transform: translate(0, 0) scale(0.7) rotate(0deg);
+      0% { opacity: 1; transform: translate(0, 0) scale(0.7) rotate(0deg); }
+      100% { opacity: 0; transform: translate(var(--tx), var(--ty)) scale(1.25) rotate(var(--rot)); }
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .tokenomics-grid,
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
-      100% {
-        opacity: 0;
-        transform: translate(var(--tx), var(--ty)) scale(1.25) rotate(var(--rot));
+
+      .nav-socials {
+        display: none;
       }
     }
 
-    /* Responsive Breakpoints */
-    @media (max-width: 960px) {
+    @media (max-width: 920px) {
       .hero-inner {
         grid-template-columns: 1fr;
         text-align: center;
       }
 
-      .hero p {
+      .hero-desc,
+      .notify-form,
+      .ca-strip {
         margin-left: auto;
         margin-right: auto;
       }
 
       .countdown,
-      .notify-form {
+      .hero-pills {
         justify-content: center;
-        margin-left: auto;
-        margin-right: auto;
       }
 
-      .features,
-      .comic-strip {
+      .cards-grid,
+      .roadmap-grid {
         grid-template-columns: 1fr;
+      }
+
+      .feature-card {
+        min-height: auto;
+      }
+
+      .feature-card p {
+        max-width: 100%;
       }
     }
 
@@ -901,14 +1138,19 @@
         display: inline-flex;
       }
 
+      .navbar-inner {
+        flex-wrap: wrap;
+      }
+
       .nav-links {
         display: none;
         width: 100%;
+        order: 3;
         flex-direction: column;
         align-items: flex-start;
         padding-top: 12px;
-        border-top: 3px solid var(--ink);
-        gap: 14px;
+        border-top: 2px solid var(--ink);
+        gap: 12px;
       }
 
       .nav-links.open {
@@ -917,34 +1159,29 @@
 
       .nav-cta {
         padding: 8px 14px;
-        font-size: 0.9rem;
+        font-size: 0.85rem;
       }
 
-      .community-box {
-        padding: 28px 20px;
+      .tokenomics-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
       }
     }
 
     @media (max-width: 480px) {
       .notify-form {
         flex-direction: column;
+        align-items: stretch;
         padding: 8px;
       }
 
-      .notify-form button {
-        width: 100%;
-      }
-
       .time-box {
-        min-width: 62px;
-        padding: 8px 6px;
+        min-width: 60px;
       }
 
-      .bubble {
+      .mascot-toast {
         right: 0;
-        top: 6px;
-        font-size: 0.8rem;
-        padding: 7px 12px;
+        font-size: 0.76rem;
       }
     }
 
@@ -959,79 +1196,76 @@
   </style>
 </head>
 <body>
-  <!-- Navbar -->
+  <!-- ================= NAVBAR ================= -->
   <header class="navbar">
-    <a href="#home" class="logo">MEMÍN PINGUÍN</a>
+    <div class="navbar-inner">
+      <a href="#beranda" class="logo" aria-label="Memín Pinguín Beranda">
+        <span>MEMÍN</span>
+        <span>PINGUÍN</span>
+      </a>
 
-    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#home" class="active">Home</a>
-      <a href="#features">What's Coming</a>
-      <a href="#roadmap">Story Arc</a>
-      <a href="#community">Community</a>
-    </nav>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#tentang">Tentang $MEMIN</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#cara-beli">Cara Beli</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#komunitas">Komunitas</a>
+      </nav>
 
-    <div class="nav-actions">
-      <a href="#notify" class="nav-cta" id="navNotifyBtn">Notify Me!</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <div class="nav-right">
+        <div class="nav-socials" aria-label="Media sosial resmi">
+          <a href="#komunitas" title="Instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          </a>
+          <a href="#komunitas" title="X / Twitter" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#komunitas" title="Telegram" aria-label="Telegram">
+            <svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          </a>
+        </div>
+        <a href="#notify" class="nav-cta" id="navCtaBtn">Gabung Whitelist</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
 
-  <!-- Comic Ticker -->
-  <div class="comic-ticker" aria-hidden="true">
-    <div class="ticker-track">
-      <span>★ OFFICIAL WEBSITE LAUNCHING SOON</span>
-      <span class="ticker-dot">●</span>
-      <span>CLASSIC COMIC SPIRIT, BRAND-NEW HOME</span>
-      <span class="ticker-dot">●</span>
-      <span>JOIN THE VIP LAUNCH LIST FOR EARLY PREVIEWS</span>
-      <span class="ticker-dot">●</span>
-      <span>MEMÍN PINGUÍN IS ALMOST HERE!</span>
-      <span class="ticker-dot">●</span>
-      <span>★ OFFICIAL WEBSITE LAUNCHING SOON</span>
-      <span class="ticker-dot">●</span>
-      <span>CLASSIC COMIC SPIRIT, BRAND-NEW HOME</span>
-      <span class="ticker-dot">●</span>
-      <span>JOIN THE VIP LAUNCH LIST FOR EARLY PREVIEWS</span>
-      <span class="ticker-dot">●</span>
-      <span>MEMÍN PINGUÍN IS ALMOST HERE!</span>
-      <span class="ticker-dot">●</span>
-    </div>
-  </div>
-
-  <!-- Hero Section -->
   <main>
-    <section class="hero" id="home">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="beranda">
       <div class="hero-inner">
-        <div class="hero-content">
-          <div class="badge">✨ EDITION #01 — COMING SOON!</div>
+        <!-- Left Content -->
+        <div>
+          <div class="badge">Peluncuran Meme Coin Segera Hadir!</div>
           <h1>
-            THE LEGEND RETURNS IN <span>FULL COLOR!</span>
+            IKUTI PETUALANGAN<br />
+            MEME COIN <span>MEMÍN PINGUÍN!</span>
           </h1>
-          <p>
-            We're putting the final ink on the brand-new <strong>Memín Pinguín</strong> digital home.
-            Get ready for classic comic vibes, interactive fun, community drops, and exclusive launch surprises.
+          <p class="hero-desc">
+            Karakter komik legendaris yang jenaka, ceria, dan penuh petualangan kini hadir di dunia crypto sebagai <strong>$MEMIN</strong>. Bersiaplah untuk tertawa, berkumpul bersama komunitas, dan melesat bersama Memín dan kawan-kawan!
           </p>
 
-          <div class="countdown-label">⏳ Countdown to Official Launch</div>
-          <div class="countdown" id="countdown" role="timer" aria-live="polite">
+          <div class="countdown-label">PELUNCURAN DALAM:</div>
+          <div class="countdown" role="timer" aria-live="polite">
             <div class="time-box">
-              <span class="num" id="days">00</span>
-              <span class="lbl">Days</span>
+              <span class="num" id="days">14</span>
+              <span class="lbl">HARI</span>
             </div>
             <span class="colon" aria-hidden="true">:</span>
             <div class="time-box">
-              <span class="num" id="hours">00</span>
-              <span class="lbl">Hours</span>
+              <span class="num" id="hours">06</span>
+              <span class="lbl">JAM</span>
             </div>
             <span class="colon" aria-hidden="true">:</span>
             <div class="time-box">
-              <span class="num" id="minutes">00</span>
-              <span class="lbl">Mins</span>
+              <span class="num" id="minutes">45</span>
+              <span class="lbl">MENIT</span>
             </div>
             <span class="colon" aria-hidden="true">:</span>
             <div class="time-box" id="secBox">
-              <span class="num" id="seconds">00</span>
-              <span class="lbl">Secs</span>
+              <span class="num" id="seconds">20</span>
+              <span class="lbl">DETIK</span>
             </div>
           </div>
 
@@ -1040,201 +1274,331 @@
               type="email"
               id="emailInput"
               name="email"
-              placeholder="Enter your email for VIP launch alerts..."
-              aria-label="Email address"
+              placeholder="Masukkan alamat email-mu..."
+              aria-label="Alamat email"
               autocomplete="email"
               required
             />
-            <button type="submit">Notify Me!</button>
+            <button type="submit">Beri Tahu Saya!</button>
           </form>
           <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
-          <div class="waitlist-meta" id="waitlistMeta">🔥 Join fans waiting for Issue #1 — zero spam, pure comic fun.</div>
+
+          <div class="ca-strip">
+            <div class="ca-text">
+              <strong>CA $MEMIN:</strong>
+              <span id="caValue">Segera Diumumkan Saat Launch (Fair Launch)</span>
+            </div>
+            <button type="button" class="ca-copy-btn" id="copyCaBtn">Salin CA</button>
+          </div>
+
+          <div class="hero-pills">
+            <span class="mini-pill">🔥 0% Tax</span>
+            <span class="mini-pill">🔒 LP Locked</span>
+            <span class="mini-pill">🚀 Fair Launch</span>
+            <span class="mini-pill">🎉 100% Komunitas</span>
+          </div>
         </div>
 
+        <!-- Right Visual Showcase -->
         <div class="hero-visual">
           <div class="hero-logo-stack">MEMÍN<br />PINGUÍN</div>
 
-          <div
-            class="char-circle"
-            id="charCircle"
-            role="button"
-            tabindex="0"
-            aria-label="Interactive Memín Pinguín mascot badge — click for a comic quote"
-          >
-            <!-- Place your own character artwork named "memin.png" in the same folder to auto-display it -->
-            <img
-              src="memin.png"
-              alt="Memín Pinguín official character"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="char-fallback">
-              <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <!-- Comic starburst -->
-                <polygon
-                  points="120,8 142,46 184,26 178,70 224,78 194,112 228,144 184,154 196,198 152,186 138,230 112,194 74,220 76,174 32,174 56,136 16,110 58,92 42,48 86,62 96,18"
-                  fill="#FFC300"
-                  stroke="#111111"
-                  stroke-width="6"
-                  stroke-linejoin="round"
-                />
-                <!-- Inner badge circle -->
-                <circle cx="120" cy="120" r="68" fill="#D9261C" stroke="#111111" stroke-width="6" />
-                <circle cx="120" cy="120" r="56" fill="#2B7BB9" stroke="#111111" stroke-width="4" />
-                <!-- Comic Cap Icon -->
-                <path d="M74 118 C74 84, 166 84, 166 118 Z" fill="#FFC300" stroke="#111111" stroke-width="5" />
-                <path d="M68 118 Q120 105 184 124 Q124 134 68 118 Z" fill="#D9261C" stroke="#111111" stroke-width="5" stroke-linejoin="round" />
-                <circle cx="120" cy="86" r="7" fill="#FFF8E7" stroke="#111111" stroke-width="4" />
-                <!-- Smile / Emblem Banner -->
-                <rect x="64" y="138" width="112" height="32" rx="10" fill="#FFF8E7" stroke="#111111" stroke-width="5" />
-                <text
-                  x="120"
-                  y="161"
-                  text-anchor="middle"
-                  font-family="Bangers, cursive"
-                  font-size="22"
-                  letter-spacing="1.5"
-                  fill="#111111"
-                >COMING SOON!</text>
-              </svg>
-            </div>
-          </div>
+          <div class="mascot-stage">
+            <!-- Comic Rays, Triangles, Stars & Sparkles matching mockup -->
+            <svg class="comic-sparks" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Top-left comic star -->
+              <polygon points="62,62 67,74 80,75 70,83 73,96 62,89 51,96 54,83 44,75 57,74" fill="#FFDA47" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <!-- Top-right 4-point sparkle -->
+              <path d="M398 54 L403 70 L419 75 L403 80 L398 96 L393 80 L377 75 L393 70 Z" fill="#FFF" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <!-- Left action triangles -->
+              <polygon points="18,162 68,186 24,180" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="22,226 64,220 26,242" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="34,344 74,316 50,358" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <!-- Right comic action lines -->
+              <polygon points="392,138 438,104 404,148" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="402,158 446,144 406,168" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <!-- Right comic starburst -->
+              <polygon points="416,210 424,228 442,222 432,238 448,250 429,254 434,272 417,260 404,274 406,255 388,250 405,238 396,220 412,228" fill="#FFDA47" stroke="#D9261C" stroke-width="2.5" stroke-linejoin="round" />
+              <!-- Bottom-right sparkle -->
+              <path d="M388 378 L392 390 L404 394 L392 398 L388 410 L384 398 L372 394 L384 390 Z" fill="#FFF" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <!-- Bottom-left tiny sparkle -->
+              <path d="M78 394 L81 402 L89 405 L81 408 L78 416 L75 408 L67 405 L75 402 Z" fill="#FFF" stroke="#111" stroke-width="2" stroke-linejoin="round" />
+            </svg>
 
-          <div class="bubble" id="speechBubble">¡Hola amigos! Ready?</div>
-          <div class="char-hint">👆 Tap the emblem for a comic pop!</div>
+            <div
+              class="char-circle"
+              id="charCircle"
+              role="button"
+              tabindex="0"
+              aria-label="Maskot Memín Pinguín interaktif — klik untuk kejutan komik"
+            >
+              <img
+                src="assets/memin-mascot.jpg"
+                alt="Maskot Meme Coin Memín Pinguín"
+              />
+            </div>
+
+            <div class="mascot-toast" id="mascotToast">Hola Amigos! Siap ke bulan? 🚀</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="section-wrap" id="features">
-      <div class="section-head">
-        <div class="section-kicker">Sneak Peek</div>
-        <h2>What's Inside the New Website?</h2>
-        <p>Packed with bold comic art, playful energy, and everything fans need to celebrate Memín Pinguín online.</p>
-      </div>
-
-      <div class="features">
-        <article class="card yellow">
-          <div class="card-bubble">Issue #1</div>
-          <div class="card-icon" aria-hidden="true">🎨</div>
-          <h3>Classic Comic Energy</h3>
-          <p>
-            Bold ink outlines, vibrant retro halftone panels, and playful storytelling crafted to honor the unmistakable charm and humor of Memín Pinguín.
-          </p>
+    <!-- ================= 3 SIGNATURE CARDS (MOCKUP STYLE) ================= -->
+    <section class="cards-section" id="tentang">
+      <div class="cards-grid">
+        <!-- Yellow Card -->
+        <article class="feature-card yellow">
+          <div class="speech-bubble">Hola Amigos!<br />Pantau terus ya!</div>
+          <div>
+            <h3>Kisah &amp; Visi $MEMIN</h3>
+            <p>
+              Menghidupkan kembali keceriaan komik klasik ke dalam meme coin berbasis komunitas yang jujur, seru, dan penuh nostalgia.
+            </p>
+          </div>
+          <div class="card-footer-row">
+            <span class="card-tag">Edisi #01</span>
+            <!-- Retro Red Cap SVG accent -->
+            <svg class="card-art" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 54 C18 26, 70 26, 70 54 Z" fill="#D9261C" stroke="#111" stroke-width="4" />
+              <path d="M14 54 Q46 44 82 58 Q48 66 14 54 Z" fill="#FFF" stroke="#111" stroke-width="4" stroke-linejoin="round" />
+              <circle cx="44" cy="27" r="5" fill="#FFF" stroke="#111" stroke-width="3" />
+            </svg>
+          </div>
         </article>
 
-        <article class="card red">
-          <div class="card-bubble">Exclusive</div>
-          <div class="card-icon" aria-hidden="true">🎁</div>
-          <h3>VIP Launch Surprises</h3>
-          <p>
-            Early subscribers get first dibs on sneak peeks, collectible digital art, special launch announcements, and community-only perks.
-          </p>
+        <!-- Red Card -->
+        <article class="feature-card red">
+          <div>
+            <h3>Tokenomics &amp; Amigos</h3>
+            <p>
+              Tanpa pajak tersembunyi, tanpa alokasi tim yang rakus. 100% dirancang untuk fair launch, likuiditas aman, dan pertumbuhan organik.
+            </p>
+          </div>
+          <div class="card-footer-row">
+            <span class="card-tag">0% Buy/Sell Tax</span>
+            <!-- Comic Coin SVG accent -->
+            <svg class="card-art" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="45" cy="45" r="34" fill="#FFC815" stroke="#111" stroke-width="4" />
+              <circle cx="45" cy="45" r="25" fill="#FFDA47" stroke="#111" stroke-width="3" stroke-dasharray="6 4" />
+              <text x="45" y="55" text-anchor="middle" font-family="Bangers, cursive" font-size="30" fill="#D9261C" stroke="#111" stroke-width="1.2">$M</text>
+            </svg>
+          </div>
         </article>
 
-        <article class="card blue">
-          <div class="card-bubble">Together</div>
-          <div class="card-icon" aria-hidden="true">🌍</div>
-          <h3>Global Fan Club</h3>
-          <p>
-            Connect with fellow fans, share memes and artwork, vote on upcoming features, and help shape the next chapter of the Memín Pinguín universe.
-          </p>
+        <!-- Blue Card -->
+        <article class="feature-card blue">
+          <div class="speech-bubble">Hola Amigos!<br />Siap ke Bulan!</div>
+          <div>
+            <h3>Komik, Meme &amp; Airdrop</h3>
+            <p>
+              Nikmati strip komik digital mingguan, kontes meme berhadiah token $MEMIN, serta bonus eksklusif untuk pendukung awal whitelist.
+            </p>
+          </div>
+          <div class="card-footer-row">
+            <span class="card-tag">Reward Komunitas</span>
+            <!-- Comic Book Panel SVG accent -->
+            <svg class="card-art" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="14" y="16" width="56" height="62" rx="6" fill="#FFF" stroke="#111" stroke-width="4" transform="rotate(-6 45 45)" />
+              <rect x="22" y="24" width="40" height="22" rx="3" fill="#FFC815" stroke="#111" stroke-width="3" transform="rotate(-6 45 45)" />
+              <rect x="24" y="52" width="18" height="16" rx="2" fill="#D9261C" stroke="#111" stroke-width="3" transform="rotate(-6 45 45)" />
+              <rect x="46" y="52" width="16" height="16" rx="2" fill="#2B7BB9" stroke="#111" stroke-width="3" transform="rotate(-6 45 45)" />
+            </svg>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- Story Arc / Roadmap Section -->
-    <section class="roadmap-section" id="roadmap">
-      <div class="section-wrap">
+    <!-- ================= TOKENOMICS SECTION ================= -->
+    <section class="section-band cream" id="tokenomics">
+      <div class="section-container">
         <div class="section-head">
-          <div class="section-kicker">Launch Comic Strip</div>
-          <h2>Our 3-Panel Road to Launch</h2>
-          <p>Follow the action from first teaser all the way to grand opening day.</p>
+          <div class="section-kicker">Transparan &amp; Adil</div>
+          <h2>Tokenomics <span>$MEMIN</span></h2>
+          <p>Dirancang simpel seperti komik favoritmu: tanpa ribet, tanpa pajak, dan sepenuhnya untuk kekuatan komunitas.</p>
         </div>
 
-        <div class="comic-strip">
-          <div class="panel">
-            <span class="panel-tag">PANEL 01</span>
-            <h3>The Teaser Drops</h3>
-            <p>
-              Official Coming Soon headquarters goes live with the countdown clock, VIP waitlist signup, and first community channels.
-            </p>
-            <div class="panel-status">
-              <span class="status-dot live"></span> Now Live
-            </div>
+        <div class="tokenomics-grid">
+          <div class="stat-card">
+            <div class="stat-val">1.000.000.000</div>
+            <div class="stat-lbl">Total Supply $MEMIN</div>
           </div>
-
-          <div class="panel">
-            <span class="panel-tag">PANEL 02</span>
-            <h3>Artwork &amp; Previews</h3>
-            <p>
-              Unlock behind-the-scenes comic panels, character showcases, and early community events before the countdown hits zero.
-            </p>
-            <div class="panel-status">
-              <span class="status-dot next"></span> Up Next
-            </div>
+          <div class="stat-card">
+            <div class="stat-val">0% / 0%</div>
+            <div class="stat-lbl">Pajak Beli &amp; Jual</div>
           </div>
+          <div class="stat-card">
+            <div class="stat-val">LOCKED</div>
+            <div class="stat-lbl">Likuiditas (LP Burn/Lock)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">FAIR LAUNCH</div>
+            <div class="stat-lbl">Tanpa Presale Pribadi</div>
+          </div>
+        </div>
 
-          <div class="panel">
-            <span class="panel-tag">PANEL 03</span>
-            <h3>Grand Official Launch</h3>
-            <p>
-              Full interactive website opens its doors to the world with exclusive drops, lore highlights, and nonstop comic fun!
-            </p>
-            <div class="panel-status">
-              <span class="status-dot soon"></span> Coming Soon
+        <div class="alloc-box">
+          <div class="alloc-bar" aria-label="Distribusi alokasi token $MEMIN">
+            <div class="alloc-lp" title="85% Liquidity Pool"></div>
+            <div class="alloc-comm" title="10% Komunitas & Airdrop"></div>
+            <div class="alloc-mkt" title="5% Marketing & Listing"></div>
+          </div>
+          <div class="alloc-legend">
+            <div class="legend-item">
+              <span class="legend-dot" style="background: var(--yellow);"></span>
+              <span><strong>85%</strong> Liquidity Pool (Dikunci / Burn)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background: var(--red);"></span>
+              <span><strong>10%</strong> Kontes Meme &amp; Airdrop Komunitas</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-dot" style="background: var(--blue);"></span>
+              <span><strong>5%</strong> Marketing, Kolaborasi &amp; Listing CEX</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Community Section -->
-    <section class="section-wrap" id="community">
-      <div class="community-box">
-        <div class="community-copy">
-          <h2>Don't Miss a Single Panel!</h2>
-          <p>
-            Hang out with the crew while we finish sketching the launch. Follow our official channels or share this page with a friend.
-          </p>
+    <!-- ================= CARA BELI SECTION ================= -->
+    <section class="section-band white" id="cara-beli">
+      <div class="section-container">
+        <div class="section-head">
+          <div class="section-kicker">Panduan Cepat</div>
+          <h2>Cara Beli <span>$MEMIN</span> Saat Launch</h2>
+          <p>Hanya butuh 4 langkah mudah untuk bergabung dalam petualangan Memín Pinguín begitu peluncuran dibuka.</p>
         </div>
 
-        <div class="social-pills">
-          <a href="#notify" class="social-btn" aria-label="Join Telegram community">✈️ Telegram</a>
-          <a href="#notify" class="social-btn" aria-label="Follow on X / Twitter">𝕏 Twitter</a>
-          <a href="#notify" class="social-btn" aria-label="Follow on Instagram">📸 Instagram</a>
-          <button type="button" class="social-btn" id="shareBtn">🔗 Share Page</button>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Buat Wallet Crypto</h3>
+            <p>Unduh aplikasi wallet resmi (seperti Phantom, MetaMask, atau Trust Wallet) dan simpan seed phrase dengan aman.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Isi Saldo Utama</h3>
+            <p>Beli atau transfer koin jaringan utama ke wallet kamu sebagai modal swap dan biaya transaksi (gas fee).</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Buka DEX Resmi</h3>
+            <p>Saat hitung mundur selesai, klik tautan DEX resmi dari website ini dan hubungkan wallet kamu.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Swap ke $MEMIN</h3>
+            <p>Tempel Contract Address resmi $MEMIN, tentukan jumlah yang diinginkan, lalu konfirmasi swap. Selamat bergabung, Amigo!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ROADMAP SECTION ================= -->
+    <section class="section-band cream" id="roadmap">
+      <div class="section-container">
+        <div class="section-head">
+          <div class="section-kicker">Strip Petualangan</div>
+          <h2>Roadmap <span>$MEMIN</span></h2>
+          <p>Setiap babak membawa keseruan baru untuk komunitas Memín Pinguín di seluruh dunia.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="phase-card">
+            <span class="phase-badge">EPISODE 01 — SEKARANG</span>
+            <h3>Persiapan &amp; Komunitas</h3>
+            <ul>
+              <li>Peluncuran situs resmi Coming Soon &amp; Whitelist</li>
+              <li>Pembentukan komunitas Telegram &amp; X (Twitter)</li>
+              <li>Rilis paket stiker &amp; meme resmi Memín Pinguín</li>
+              <li>Kontes meme pre-launch berhadiah airdrop</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-badge">EPISODE 02 — PELUNCURAN</span>
+            <h3>Fair Launch &amp; Viral</h3>
+            <ul>
+              <li>Peluncuran resmi $MEMIN di DEX &amp; publikasi CA</li>
+              <li>Penguncian likuiditas &amp; verifikasi transparansi</li>
+              <li>Listing di DexScreener, CoinGecko &amp; CoinMarketCap</li>
+              <li>Kampanye viral bersama kreator &amp; komunitas meme</li>
+            </ul>
+          </article>
+
+          <article class="phase-card">
+            <span class="phase-badge">EPISODE 03 — EKSPANSI</span>
+            <h3>Ekosistem Komik &amp; CEX</h3>
+            <ul>
+              <li>Rilis seri komik digital interaktif Memín Pinguín</li>
+              <li>Koleksi NFT &amp; merchandise edisi terbatas</li>
+              <li>Ekspansi ke bursa CEX tingkat menengah &amp; global</li>
+              <li>Event komunitas &amp; kolaborasi Web3 jangka panjang</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMMUNITY SECTION ================= -->
+    <section class="section-band white" id="komunitas">
+      <div class="section-container">
+        <div class="community-banner">
+          <div class="community-copy">
+            <h2>Gabung Bersama Para Amigos!</h2>
+            <p>
+              Jangan sampai ketinggalan pengumuman Contract Address resmi dan info menit-ke-menit peluncuran $MEMIN. Ikuti kanal resmi kami sekarang!
+            </p>
+          </div>
+          <div class="community-actions">
+            <a href="#notify" class="comm-btn">✈️ Telegram</a>
+            <a href="#notify" class="comm-btn">𝕏 Twitter / X</a>
+            <a href="#notify" class="comm-btn">📸 Instagram</a>
+            <button type="button" class="comm-btn" id="shareBtn">🔗 Bagikan Halaman</button>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
     <div class="footer-inner">
-      <div class="footer-logo">MEMÍN PINGUÍN</div>
+      <div class="footer-brand">MEMÍN PINGUÍN ($MEMIN)</div>
       <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#features">What's Coming</a>
-        <a href="#roadmap">Story Arc</a>
-        <a href="#community">Community</a>
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang $MEMIN</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#cara-beli">Cara Beli</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#komunitas">Komunitas</a>
       </div>
-      <p>© <span id="year">2026</span> Memín Pinguín. All rights reserved. Stay tuned for the official launch!</p>
+      <p style="font-size: 0.88rem; color: #ddd;">© <span id="year">2026</span> Memín Pinguín Community. Hak cipta dilindungi.</p>
+      <p class="disclaimer">
+        Disclaimer: $MEMIN adalah meme coin berbasis komunitas yang dibuat untuk tujuan hiburan dan budaya internet. Tidak ada jaminan nilai intrinsik maupun ekspektasi keuntungan finansial. Selalu lakukan riset mandiri (DYOR) sebelum berpartisipasi di aset kripto.
+      </p>
     </div>
   </footer>
 
   <script>
     (function () {
       // ============================================================
-      // 1. COUNTDOWN TIMER
-      // Customize your exact launch date below (ISO 8601 format):
+      // 1. KONFIGURASI PELUNCURAN (Ubah di sini dengan mudah!)
       // ============================================================
-      const CONFIGURED_LAUNCH = new Date('2027-02-01T00:00:00Z').getTime();
+      // Ganti dengan tanggal peluncuran resmi Anda (format ISO 8601)
+      const CONFIGURED_LAUNCH = new Date('2027-01-08T12:00:00+07:00').getTime();
+      // Ganti dengan Contract Address resmi saat token sudah di-deploy
+      const OFFICIAL_CA = 'Segera Diumumkan Saat Launch (Fair Launch)';
+
+      const caValueEl = document.getElementById('caValue');
+      caValueEl.textContent = OFFICIAL_CA;
+
       const nowInit = Date.now();
       const targetTime =
         CONFIGURED_LAUNCH > nowInit
           ? CONFIGURED_LAUNCH
-          : nowInit + 30 * 24 * 60 * 60 * 1000;
+          : nowInit + (14 * 24 + 6) * 60 * 60 * 1000;
 
       const daysEl = document.getElementById('days');
       const hoursEl = document.getElementById('hours');
@@ -1259,16 +1623,16 @@
         secsEl.textContent = pad(s);
 
         secBox.classList.add('tick');
-        setTimeout(() => secBox.classList.remove('tick'), 150);
+        setTimeout(() => secBox.classList.remove('tick'), 140);
       }
 
       updateCountdown();
       setInterval(updateCountdown, 1000);
 
       // ============================================================
-      // 2. COMIC BURST ANIMATION HELPER
+      // 2. EFEK PARTIKEL KOMIK
       // ============================================================
-      const COMIC_WORDS = ['POW!', 'BAM!', 'BOOM!', 'ZAP!', '¡OLE!', '★'];
+      const COMIC_WORDS = ['POW!', 'BAM!', '$MEMIN!', 'MOON!', '¡OLE!', '★'];
 
       function spawnComicBurst(x, y, count = 6) {
         for (let i = 0; i < count; i++) {
@@ -1277,65 +1641,58 @@
           el.textContent = COMIC_WORDS[Math.floor(Math.random() * COMIC_WORDS.length)];
           const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
           const dist = 55 + Math.random() * 65;
-          const tx = Math.cos(angle) * dist + 'px';
-          const ty = Math.sin(angle) * dist - 20 + 'px';
-          const rot = (Math.random() * 40 - 20).toFixed(0) + 'deg';
-
           el.style.left = x + 'px';
           el.style.top = y + 'px';
-          el.style.setProperty('--tx', tx);
-          el.style.setProperty('--ty', ty);
-          el.style.setProperty('--rot', rot);
-
+          el.style.setProperty('--tx', Math.cos(angle) * dist + 'px');
+          el.style.setProperty('--ty', Math.sin(angle) * dist - 20 + 'px');
+          el.style.setProperty('--rot', (Math.random() * 40 - 20).toFixed(0) + 'deg');
           document.body.appendChild(el);
           setTimeout(() => el.remove(), 980);
         }
       }
 
       // ============================================================
-      // 3. INTERACTIVE CHARACTER CIRCLE & SPEECH BUBBLE
+      // 3. MASKOT INTERAKTIF
       // ============================================================
       const charCircle = document.getElementById('charCircle');
-      const speechBubble = document.getElementById('speechBubble');
+      const mascotToast = document.getElementById('mascotToast');
       const quotes = [
-        '¡Hola amigos! Ready?',
-        '¡Próximamente! Big launch ahead!',
-        '¡POW! Classic vibes, fresh site!',
-        'Sign up for the VIP list! ✨',
-        'Something awesome is brewing! 🔥'
+        'Hola Amigos! Siap ke bulan? 🚀',
+        '0% Tax, 100% Seru! 🔥',
+        '¡BOOM! $MEMIN segera meluncur!',
+        'Daftar whitelist biar nggak ketinggalan! ✨',
+        'Pantau terus ya, Amigos! 🎉'
       ];
-      let quoteIndex = 0;
+      let quoteIdx = 0;
 
-      function triggerMascotPop(event) {
-        quoteIndex = (quoteIndex + 1) % quotes.length;
-        speechBubble.textContent = quotes[quoteIndex];
-
+      function popMascot(e) {
+        quoteIdx = (quoteIdx + 1) % quotes.length;
+        mascotToast.textContent = quotes[quoteIdx];
         charCircle.classList.remove('pop');
         void charCircle.offsetWidth;
         charCircle.classList.add('pop');
 
         const rect = charCircle.getBoundingClientRect();
-        const cx = event && event.clientX ? event.clientX : rect.left + rect.width / 2;
-        const cy = event && event.clientY ? event.clientY : rect.top + rect.height / 2;
+        const cx = e && e.clientX ? e.clientX : rect.left + rect.width / 2;
+        const cy = e && e.clientY ? e.clientY : rect.top + rect.height / 2;
         spawnComicBurst(cx, cy, 5);
       }
 
-      charCircle.addEventListener('click', triggerMascotPop);
+      charCircle.addEventListener('click', popMascot);
       charCircle.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          triggerMascotPop();
+          popMascot();
         }
       });
 
       // ============================================================
-      // 4. NOTIFY ME FORM (with validation + localStorage persistence)
+      // 4. FORM WHITELIST / NOTIFY ME
       // ============================================================
       const notifyForm = document.getElementById('notify');
       const emailInput = document.getElementById('emailInput');
       const formMsg = document.getElementById('formMsg');
-      const waitlistMeta = document.getElementById('waitlistMeta');
-      const STORAGE_KEY = 'memin_pinguin_waitlist_v1';
+      const STORAGE_KEY = 'memin_coin_whitelist_v1';
 
       function getSavedEmails() {
         try {
@@ -1353,7 +1710,7 @@
             localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
           }
         } catch {
-          // Ignore storage restrictions
+          // Abaikan jika storage dibatasi
         }
       }
 
@@ -1365,36 +1722,52 @@
         formMsg.classList.remove('success', 'error');
 
         if (!emailPattern.test(email)) {
-          formMsg.textContent = '⚠️ Oops! Please enter a valid email address.';
+          formMsg.textContent = '⚠️ Mohon masukkan alamat email yang valid ya!';
           formMsg.classList.add('error');
           emailInput.focus();
           return;
         }
 
-        const existing = getSavedEmails();
-        if (existing.includes(email)) {
-          formMsg.textContent = '⭐ You are already on the VIP launch list! Stay tuned!';
+        if (getSavedEmails().includes(email)) {
+          formMsg.textContent = '⭐ Email kamu sudah terdaftar di daftar peluncuran $MEMIN!';
           formMsg.classList.add('success');
           return;
         }
 
         saveEmail(email);
-        formMsg.textContent = '🎉 ¡BOOM! You’re on the VIP launch list. See you on launch day!';
+        formMsg.textContent = '🎉 ¡BOOM! Kamu terdaftar! Kami akan kabari saat $MEMIN resmi meluncur!';
         formMsg.classList.add('success');
-        waitlistMeta.textContent = '✅ Spot reserved! We’ll ping you the moment we go live.';
         emailInput.value = '';
 
         const rect = notifyForm.getBoundingClientRect();
-        spawnComicBurst(rect.left + rect.width * 0.75, rect.top, 7);
+        spawnComicBurst(rect.left + rect.width * 0.78, rect.top, 7);
       });
 
-      // Focus input when clicking top "Notify Me!" button
-      document.getElementById('navNotifyBtn').addEventListener('click', () => {
-        setTimeout(() => emailInput.focus(), 350);
+      document.getElementById('navCtaBtn').addEventListener('click', () => {
+        setTimeout(() => emailInput.focus(), 320);
       });
 
       // ============================================================
-      // 5. MOBILE MENU & ACTIVE NAV HIGHLIGHT
+      // 5. SALIN CONTRACT ADDRESS (CA)
+      // ============================================================
+      const copyCaBtn = document.getElementById('copyCaBtn');
+      copyCaBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(OFFICIAL_CA);
+          copyCaBtn.textContent = '✅ Tersalin!';
+          setTimeout(() => {
+            copyCaBtn.textContent = 'Salin CA';
+          }, 2000);
+        } catch {
+          copyCaBtn.textContent = '📋 Salin Manual';
+          setTimeout(() => {
+            copyCaBtn.textContent = 'Salin CA';
+          }, 2000);
+        }
+      });
+
+      // ============================================================
+      // 6. MOBILE MENU & ACTIVE NAV HIGHLIGHT
       // ============================================================
       const menuToggle = document.getElementById('menuToggle');
       const navLinks = document.getElementById('navLinks');
@@ -1436,13 +1809,13 @@
       }
 
       // ============================================================
-      // 6. SHARE BUTTON & DYNAMIC YEAR
+      // 7. SHARE BUTTON & TAHUN DINAMIS
       // ============================================================
       const shareBtn = document.getElementById('shareBtn');
       shareBtn.addEventListener('click', async () => {
         const shareData = {
-          title: 'Memín Pinguín — Official Website Coming Soon',
-          text: 'The official Memín Pinguín website is launching soon!',
+          title: 'Memín Pinguín ($MEMIN) — Peluncuran Meme Coin Resmi',
+          text: 'Ikuti petualangan seru Meme Coin Memín Pinguín ($MEMIN)!',
           url: window.location.href
         };
 
@@ -1451,21 +1824,21 @@
             await navigator.share(shareData);
             return;
           } catch {
-            // Fall through to clipboard copy if cancelled
+            // Lanjut ke salin tautan jika dibatalkan
           }
         }
 
         try {
           await navigator.clipboard.writeText(window.location.href);
           const original = shareBtn.textContent;
-          shareBtn.textContent = '✅ Link Copied!';
+          shareBtn.textContent = '✅ Link Tersalin!';
           setTimeout(() => {
             shareBtn.textContent = original;
           }, 2000);
         } catch {
-          shareBtn.textContent = '📋 Copy URL from browser!';
+          shareBtn.textContent = '📋 Salin URL browser';
           setTimeout(() => {
-            shareBtn.textContent = '🔗 Share Page';
+            shareBtn.textContent = '🔗 Bagikan Halaman';
           }, 2200);
         }
       });

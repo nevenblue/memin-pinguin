@@ -1,22 +1,20 @@
-# Memín Pinguín — Official Website (Coming Soon)
+# Memín Pinguín ($MEMIN) — Website Peluncuran Meme Coin
 
-Official comic-book styled **Coming Soon** landing page for **Memín Pinguín**.
+Website resmi bergaya komik klasik untuk peluncuran meme coin **Memín Pinguín ($MEMIN)**.
 
-## Live Site
+## Live Website
 
-Once GitHub Pages finishes building, the site will be available at:
 https://nevenblue.github.io/memin-pinguin/
 
-## Features
+## Fitur Utama
 
-- Retro comic-book aesthetic (`Bangers` & `Fredoka` typography, bold ink borders, halftone backgrounds, comic shadows)
-- Live launch countdown timer (`Days : Hours : Mins : Secs`)
-- Interactive mascot emblem with comic speech-bubble quotes and pop effects
-- VIP launch notification signup form with validation and `localStorage` persistence
-- 3-panel launch roadmap, community section, mobile menu, and Web Share / Copy Link support
+- **Desain Komik Klasik**: Hero sunburst kuning keemasan dengan aksen halftone, maskot komik interaktif (`assets/memin-mascot.jpg`), efek kilatan komik, dan 3 kartu ikonik (Kuning, Merah, Biru) dengan *speech bubble*.
+- **Countdown Peluncuran Live**: Hitung mundur `HARI : JAM : MENIT : DETIK` secara real-time.
+- **Form Whitelist & Notifikasi**: Validasi email, penyimpanan `localStorage`, dan animasi partikel komik.
+- **Fitur Meme Coin**: Kotak salin Contract Address (`CA`), rincian Tokenomics (`1B $MEMIN`, `0% Tax`, `LP Locked`), panduan 4 langkah **Cara Beli**, **Roadmap 3 Episode**, dan tombol **Komunitas**.
 
-## Quick Customization
+## Cara Kustomisasi Cepat
 
-1. **Character Artwork**: Add an image named `memin.png` in the project root to automatically replace the default comic SVG emblem.
-2. **Launch Date**: Update `CONFIGURED_LAUNCH` inside the `<script>` tag in `index.html`.
-3. **Social Links**: Replace the `#notify` links in the Community section of `index.html` with your official Telegram, X/Twitter, and Instagram URLs.
+1. **Tanggal Launch & Contract Address (`CA`)**: Ubah konstanta `CONFIGURED_LAUNCH` dan `OFFICIAL_CA` di bagian `<script>` pada `index.html`.
+2. **Gambar Maskot**: Ganti file `assets/memin-mascot.jpg` jika ingin menggunakan ilustrasi lain.
+3. **Link Sosial Media**: Perbarui tautan Telegram, X/Twitter, dan Instagram di navbar dan section `#komunitas` pada `index.html`.
