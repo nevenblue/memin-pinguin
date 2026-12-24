@@ -7,7 +7,9 @@
   <meta name="description" content="Ikuti petualangan seru Meme Coin Memín Pinguín ($MEMIN)! Karakter komik legendaris kini hadir di Web3 dengan semangat komunitas, 0% pajak, dan peluncuran yang adil." />
   <meta property="og:title" content="Memín Pinguín ($MEMIN) — Peluncuran Meme Coin Resmi" />
   <meta property="og:description" content="Situs resmi peluncuran meme coin $MEMIN segera hadir! Daftar whitelist sekarang dan bersiap melesat bersama Memín dan kawan-kawan." />
+  <meta property="og:image" content="assets/memin-og.jpg" />
   <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="assets/memin-og.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@500;600;700&family=Rubik:wght@700;800;900&display=swap" rel="stylesheet" />
@@ -472,40 +474,12 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 16px 24px 8px;
-    }
-
-    .hero-logo-stack {
-      font-family: 'Bangers', cursive;
-      font-size: clamp(3rem, 5.2vw, 4.5rem);
-      line-height: 0.82;
-      letter-spacing: 2px;
-      text-align: center;
-      color: var(--red);
-      text-shadow:
-        -3px -3px 0 #fff,
-         3px -3px 0 #fff,
-        -3px  3px 0 #fff,
-         3px  3px 0 #fff,
-         0   -3.5px 0 #fff,
-         0    3.5px 0 #fff,
-        -3.5px 0   0 #fff,
-         3.5px 0   0 #fff,
-        -5px -5px 0 var(--ink),
-         5px -5px 0 var(--ink),
-        -5px  5px 0 var(--ink),
-         5px  5px 0 var(--ink),
-         6px  7px 0 var(--ink);
-      margin-bottom: -34px;
-      z-index: 5;
-      transform: rotate(-3deg);
-      user-select: none;
+      padding: 4px 16px 12px;
     }
 
     .mascot-stage {
       position: relative;
-      width: min(370px, 84vw);
-      aspect-ratio: 1 / 1;
+      width: min(410px, 88vw);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -514,25 +488,22 @@
     /* Surrounding comic sparks SVG */
     .comic-sparks {
       position: absolute;
-      inset: -16%;
-      width: 132%;
-      height: 132%;
+      inset: -8% -14% -4% -14%;
+      width: 128%;
+      height: 112%;
       pointer-events: none;
       z-index: 1;
     }
 
     .char-circle {
       width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      background: var(--yellow);
-      border: 5.5px solid var(--ink);
-      box-shadow: 0 8px 0 rgba(17, 17, 17, 0.18);
-      overflow: hidden;
       position: relative;
       z-index: 3;
       cursor: pointer;
       transition: transform 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .char-circle:hover {
@@ -545,23 +516,24 @@
 
     @keyframes comicPop {
       0% { transform: scale(1); }
-      40% { transform: scale(1.07) rotate(-2.5deg); }
+      40% { transform: scale(1.06) rotate(-2deg); }
       75% { transform: scale(0.98) rotate(1.5deg); }
       100% { transform: scale(1); }
     }
 
-    .char-circle img {
+    .hero-artwork {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 22%;
+      height: auto;
       display: block;
+      filter: drop-shadow(0 8px 0 rgba(17, 17, 17, 0.14));
+      user-select: none;
+      -webkit-user-drag: none;
     }
 
     .mascot-toast {
       position: absolute;
-      bottom: -8px;
-      right: -6px;
+      bottom: 6px;
+      right: -4px;
       z-index: 6;
       background: #ffffff;
       color: var(--ink);
@@ -572,7 +544,7 @@
       font-weight: 700;
       box-shadow: 3px 3px 0 var(--ink);
       animation: float 3s ease-in-out infinite;
-      max-width: 210px;
+      max-width: 215px;
       text-align: center;
     }
 
@@ -1301,28 +1273,26 @@
 
         <!-- Right Visual Showcase -->
         <div class="hero-visual">
-          <div class="hero-logo-stack">MEMÍN<br />PINGUÍN</div>
-
           <div class="mascot-stage">
             <!-- Comic Rays, Triangles, Stars & Sparkles matching mockup -->
-            <svg class="comic-sparks" viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <svg class="comic-sparks" viewBox="0 0 500 540" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <!-- Top-left comic star -->
-              <polygon points="62,62 67,74 80,75 70,83 73,96 62,89 51,96 54,83 44,75 57,74" fill="#FFDA47" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="74,64 79,76 92,77 82,85 85,98 74,91 63,98 66,85 56,77 69,76" fill="#FFDA47" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
               <!-- Top-right 4-point sparkle -->
-              <path d="M398 54 L403 70 L419 75 L403 80 L398 96 L393 80 L377 75 L393 70 Z" fill="#FFF" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M432 58 L437 74 L453 79 L437 84 L432 100 L427 84 L411 79 L427 74 Z" fill="#FFF" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
               <!-- Left action triangles -->
-              <polygon points="18,162 68,186 24,180" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
-              <polygon points="22,226 64,220 26,242" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
-              <polygon points="34,344 74,316 50,358" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="14,228 66,252 20,246" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="18,292 60,286 22,308" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="32,422 72,394 48,436" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
               <!-- Right comic action lines -->
-              <polygon points="392,138 438,104 404,148" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
-              <polygon points="402,158 446,144 406,168" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="424,186 474,152 436,196" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="434,206 480,192 438,216" fill="#F05A1E" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
               <!-- Right comic starburst -->
-              <polygon points="416,210 424,228 442,222 432,238 448,250 429,254 434,272 417,260 404,274 406,255 388,250 405,238 396,220 412,228" fill="#FFDA47" stroke="#D9261C" stroke-width="2.5" stroke-linejoin="round" />
+              <polygon points="452,276 460,294 478,288 468,304 484,316 465,320 470,338 453,326 440,340 442,321 424,316 441,304 432,286 448,294" fill="#FFDA47" stroke="#D9261C" stroke-width="2.5" stroke-linejoin="round" />
               <!-- Bottom-right sparkle -->
-              <path d="M388 378 L392 390 L404 394 L392 398 L388 410 L384 398 L372 394 L384 390 Z" fill="#FFF" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M430 456 L434 468 L446 472 L434 476 L430 488 L426 476 L414 472 L426 468 Z" fill="#FFF" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
               <!-- Bottom-left tiny sparkle -->
-              <path d="M78 394 L81 402 L89 405 L81 408 L78 416 L75 408 L67 405 L75 402 Z" fill="#FFF" stroke="#111" stroke-width="2" stroke-linejoin="round" />
+              <path d="M74 472 L77 480 L85 483 L77 486 L74 494 L71 486 L63 483 L71 480 Z" fill="#FFF" stroke="#111" stroke-width="2" stroke-linejoin="round" />
             </svg>
 
             <div
@@ -1333,8 +1303,9 @@
               aria-label="Maskot Memín Pinguín interaktif — klik untuk kejutan komik"
             >
               <img
-                src="assets/memin-mascot.jpg"
-                alt="Maskot Meme Coin Memín Pinguín"
+                src="assets/memin-hero.png"
+                alt="Memín Pinguín — Maskot Meme Coin Resmi"
+                class="hero-artwork"
               />
             </div>
 
