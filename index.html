@@ -797,6 +797,27 @@
       gap: 14px;
     }
 
+    .rules-pills {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 2.5px dashed rgba(17, 17, 17, 0.2);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .rule-pill {
+      background: var(--cream);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
     .legend-item {
       display: flex;
       align-items: center;
@@ -1338,13 +1359,13 @@
         <!-- Red Card -->
         <article class="feature-card red">
           <div>
-            <h3>Fair Launch on Pump.fun</h3>
+            <h3>Standard Pump.fun Rules</h3>
             <p>
-              No presale, no whitelist, no greedy team bags. 100% fair launch on the Pump.fun bonding curve with automatic LP burn on Raydium graduation.
+              1B fixed SPL supply, Mint &amp; Freeze revoked, 0% token tax, zero team allocation, and automatic LP burn once the bonding curve completes.
             </p>
           </div>
           <div class="card-footer-row">
-            <span class="card-tag">Solana • 0% Tax</span>
+            <span class="card-tag">100% Fair Launch</span>
             <svg class="card-art" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <circle cx="45" cy="45" r="34" fill="#FFC815" stroke="#111" stroke-width="4" />
               <circle cx="45" cy="45" r="25" fill="#FFDA47" stroke="#111" stroke-width="3" stroke-dasharray="6 4" />
@@ -1357,13 +1378,13 @@
         <article class="feature-card blue">
           <div class="speech-bubble">¡Hola Amigos!<br />To the Moon!</div>
           <div>
-            <h3>Comics, Memes &amp; Drops</h3>
+            <h3>Comics, Memes &amp; Culture</h3>
             <p>
-              Enjoy weekly digital comic strips, community meme contests with $MEMIN prizes, and special rewards for active holders from day one.
+              Powered purely by community energy: weekly Memín Pinguín comic strips, viral meme raids, sticker packs, and nonstop fun across Solana.
             </p>
           </div>
           <div class="card-footer-row">
-            <span class="card-tag">Community Rewards</span>
+            <span class="card-tag">Community Powered</span>
             <svg class="card-art" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <rect x="14" y="16" width="56" height="62" rx="6" fill="#FFF" stroke="#111" stroke-width="4" transform="rotate(-6 45 45)" />
               <rect x="22" y="24" width="40" height="22" rx="3" fill="#FFC815" stroke="#111" stroke-width="3" transform="rotate(-6 45 45)" />
@@ -1379,44 +1400,50 @@
     <section class="section-band cream" id="tokenomics">
       <div class="section-container">
         <div class="section-head">
-          <div class="section-kicker">Pump.fun Fair Launch</div>
+          <div class="section-kicker">Standard Pump.fun Mechanics</div>
           <h2><span>$MEMIN</span> Tokenomics</h2>
-          <p>Standard transparent Pump.fun tokenomics on Solana: 1 billion fixed supply, zero taxes, no presale, and automatic LP burn upon Raydium graduation.</p>
+          <p>100% standard Pump.fun SPL token rules on Solana: 1 billion fixed supply, Mint &amp; Freeze revoked, zero token tax, no presale, no team allocation, and automatic LP burn at graduation.</p>
         </div>
 
         <div class="tokenomics-grid">
           <div class="stat-card">
             <div class="stat-val">1,000,000,000</div>
-            <div class="stat-lbl">Total $MEMIN Supply</div>
+            <div class="stat-lbl">Fixed Supply (SPL)</div>
           </div>
           <div class="stat-card">
-            <div class="stat-val">0% / 0%</div>
-            <div class="stat-lbl">Buy &amp; Sell Tax</div>
+            <div class="stat-val">0% TAX</div>
+            <div class="stat-lbl">Mint &amp; Freeze Revoked</div>
           </div>
           <div class="stat-card">
-            <div class="stat-val">PUMP.FUN</div>
-            <div class="stat-lbl">Solana Fair Launch</div>
+            <div class="stat-val">NO TEAM BAG</div>
+            <div class="stat-lbl">No Presale • No Whitelist</div>
           </div>
           <div class="stat-card">
             <div class="stat-val">LP BURNED</div>
-            <div class="stat-lbl">On Raydium Graduation</div>
+            <div class="stat-lbl">Auto-Migration at 100% Curve</div>
           </div>
         </div>
 
         <div class="alloc-box">
-          <div class="alloc-bar" aria-label="$MEMIN Pump.fun token allocation breakdown">
-            <div class="alloc-lp" title="80% Pump.fun Public Bonding Curve"></div>
-            <div class="alloc-comm" title="20% Raydium Liquidity Pool (Auto-Burned)"></div>
+          <div class="alloc-bar" aria-label="$MEMIN Pump.fun standard token distribution">
+            <div class="alloc-lp" title="~80% Pump.fun Public Bonding Curve"></div>
+            <div class="alloc-comm" title="~20% DEX Liquidity Pool (Auto-Burned at Graduation)"></div>
           </div>
           <div class="alloc-legend">
             <div class="legend-item">
               <span class="legend-dot" style="background: var(--yellow);"></span>
-              <span><strong>80%</strong> Pump.fun Bonding Curve (100% Open Fair Launch — No Whitelist)</span>
+              <span><strong>~80% (~800M)</strong> Pump.fun Bonding Curve — 100% Open Public Fair Launch</span>
             </div>
             <div class="legend-item">
               <span class="legend-dot" style="background: var(--green);"></span>
-              <span><strong>20%</strong> Raydium Liquidity Pool (Auto-Locked &amp; Burned at Graduation)</span>
+              <span><strong>~20% (~200M)</strong> DEX Liquidity Pool (PumpSwap) — Auto-Locked &amp; Burned on Graduation</span>
             </div>
+          </div>
+          <div class="rules-pills">
+            <span class="rule-pill">✅ Standard Pump.fun SPL Contract</span>
+            <span class="rule-pill">🔒 Mint Authority Revoked</span>
+            <span class="rule-pill">❄️ Freeze Authority Revoked</span>
+            <span class="rule-pill">🚫 0% Dev / Team Allocation</span>
           </div>
         </div>
       </div>
@@ -1479,12 +1506,12 @@
 
           <article class="phase-card">
             <span class="phase-badge">EPISODE 02 — GRADUATION</span>
-            <h3>Raydium &amp; Viral Push</h3>
+            <h3>Bonding Curve &amp; PumpSwap</h3>
             <ul>
-              <li>Complete Pump.fun bonding curve &amp; graduate to Raydium</li>
-              <li>Automatic LP burn &amp; full on-chain transparency</li>
-              <li>DexScreener, Birdeye &amp; Jupiter verified listings</li>
-              <li>Viral meme contests &amp; Solana creator collaborations</li>
+              <li>Complete 100% Pump.fun bonding curve &amp; graduate to PumpSwap</li>
+              <li>Automatic LP burn &amp; Mint/Freeze revoked verification</li>
+              <li>DexScreener, Birdeye &amp; Jupiter verified trading</li>
+              <li>Organic meme raids &amp; Solana community collaborations</li>
             </ul>
           </article>
 
@@ -1620,8 +1647,8 @@
       const mascotToast = document.getElementById('mascotToast');
       const quotes = [
         '¡Hola Amigos! Pump.fun at 21:00 WIB! 💊🚀',
-        'No Whitelist! 100% Solana Fair Launch! 🔥',
-        '0% Tax, Bonding Curve to Raydium! 🎉',
+        'No Whitelist! 100% Standard Pump.fun Launch! 🔥',
+        '1B Fixed Supply • Mint & Freeze Revoked! 🔒',
         '¡BOOM! Load your SOL for 21:00 WIB!',
         'Stay tuned, Amigos! ✨'
       ];
